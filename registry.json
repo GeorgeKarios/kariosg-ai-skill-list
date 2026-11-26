@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed": "2026-11-26",
-  "policy": "Source reference catalog; not an installation manifest. Source-verified means actual source file and pinned commit were read, not runtime validated. Candidates must be verified before use. Draft voice skill not approved for global deployment.",
+  "policy": "Reference catalogue, not installation manifest. source-verified = pinned installed skill file read; upstream-verified = pinned public documentation inspected (not execution or security audit); draft = not approved. Licenses, scope, runtime tests and identity ambiguity are separate. No installation authorized.",
   "skills": [
     {
       "id": "apple-look",
@@ -24,7 +24,8 @@
       "dependencies": [
         "references/ as directed by SKILL.md"
       ],
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "supported_agents_documented": "Upstream documents Claude Code, Codex, Cursor, Antigravity, OpenCode, Windsurf and skills-capable hosts; installed copy untested."
     },
     {
       "id": "apple-motion",
@@ -38,7 +39,7 @@
         "blob_sha": "c20ab372f95ce2cd9e6fe89f571ceb17151e8270",
         "root": ".claude/skills/apple-motion/"
       },
-      "upstream": null,
+      "upstream": "https://github.com/emilkowalski/skills",
       "license": {
         "status": "mit-notice-observed",
         "note": "Installed LICENSE states MIT, copyright 2026 Emil Kowalski; preserve notice and review bundled material before redistribution.",
@@ -49,7 +50,19 @@
       "dependencies": [
         "guides/ and their referenced recipe/audit files"
       ],
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_status": "Public author repository verified; matching MIT license blob and overlapping guide titles, exact local bundle revision not matched",
+      "upstream_review": {
+        "repository": "emilkowalski/skills",
+        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "path": "README.md",
+        "blob_sha": "97b93db915c578349e8df2b6d6d4353d558fac5f",
+        "evidence": [
+          "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md",
+          "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE"
+        ]
+      },
+      "supported_agents_documented": "Local Markdown bundle; public author repository uses skills CLI; exact runtime support for bundled version untested."
     },
     {
       "id": "ux-audit",
@@ -74,7 +87,8 @@
       "dependencies": [
         "agents/ and references/ as directed"
       ],
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "supported_agents_documented": "Existing Claude skill layout; portability beyond that not established. Exact upstream unresolved; local MIT license observed."
     },
     {
       "id": "graphify",
@@ -89,148 +103,394 @@
         "root": ".claude/skills/graphify/"
       },
       "upstream": "https://github.com/Graphify-Labs/graphify",
-      "upstream_status": "user-provided link; not independently matched to installed revision",
+      "upstream_status": "Official upstream documented and pinned; local installed revision not matched",
       "license": {
         "status": "unverified",
-        "note": "No LICENSE in installed skill root observed; verify upstream and bundled dependencies."
+        "note": "Current official upstream declares Apache-2.0 plus LICENSE-MIT and NOTICE. Local installed copy license/revision not established; verify before redistribution."
       },
       "load": "Read SKILL.md for exact command and dependency selection. Existing graph outputs are derived; verify freshness. Do not upload private content to external embedding services.",
       "dependencies": [
-        "runtime/dependencies specified by source; not installed or tested here"
+        "Current upstream graphifyy: Python >=3.11.5,<3.15; uv or pipx; parsing dependencies and optional extras in pinned pyproject. Local installed version may differ."
       ],
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "Graphify-Labs/graphify",
+        "commit": "02c27dc246cd7bc359d0f4acaf53a3fce595bc1e",
+        "branch": "v8",
+        "path": "README.md",
+        "blob_sha": "e2eeb121f0cb1e0e0bf59fbde09b7cd40d687c14",
+        "evidence": [
+          "https://github.com/Graphify-Labs/graphify/blob/02c27dc246cd7bc359d0f4acaf53a3fce595bc1e/README.md",
+          "https://github.com/Graphify-Labs/graphify/blob/02c27dc246cd7bc359d0f4acaf53a3fce595bc1e/pyproject.toml"
+        ]
+      },
+      "supported_agents_documented": "Current upstream lists Claude Code, Codex, OpenCode, Antigravity, Cursor, Gemini CLI and more; local bundle not tested.",
+      "cautions": "Local index only by default; optional Graphify Cloud not authorized."
     },
     {
       "id": "claude-mem",
       "name": "Claude Mem",
       "category": "codebase-maps",
-      "status": "candidate",
-      "url": null,
-      "note": "Link pending",
+      "status": "upstream-verified",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "Apache-2.0 core; hosted cloud and commercial services separate."
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "thedotmack/claude-mem",
+        "commit": "9b3b78dfa53f80e7c9c447b9269ceda255ee99d9",
+        "path": "README.md",
+        "blob_sha": "0c19eb60ec5e391f49b3f659dc7c1e6f3fb3afa4",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/README.md",
+          "https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/LICENSE",
+          "https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/docs/license.md",
+          "https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/docs/public/installation.mdx"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Persistent session memory; captures tool activity, compresses it, and retrieves relevant history.",
+      "dependencies": [
+        "Node 20.19+ in 20.x or 22.12+; Bun >=1.2.16 (macOS 27 signed launcher >=1.4.1); uv; bundled SQLite; observer provider; compatible host."
+      ],
+      "supported_agents_documented": "Claude Code >=2.1.139, Codex CLI, OpenCode >=1.3.4, Antigravity CLI, Cursor, Windsurf, OpenClaw; T3 Code integration for Claude/Codex documented. Some hosts only search memory.",
+      "install_reference": "npx claude-mem install (reference only; select local provider and explicit host after review)",
+      "cautions": "Local memory uses existing provider plan, not necessarily zero inference cost; optional hosted sync/observer paid or trial. Review capture scope, history import and provider transfers. Do not use cloud or global capture by default; Central Brain remains source of truth."
     },
     {
       "id": "floorplan",
       "name": "Floorplan",
       "category": "codebase-maps",
-      "status": "candidate",
+      "status": "upstream-verified",
       "url": "https://github.com/haydenschmitty/floorplan",
-      "note": "User-provided registry link",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "MIT"
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "haydenschmitty/floorplan",
+        "commit": "94f81b463b7617e06d873ac71323ce71644c8399",
+        "path": "README.md",
+        "blob_sha": "bc1b6116407a8594f24a4d00e1441b04529b96c3",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/README.md",
+          "https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/LICENSE",
+          "https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/docs/codex.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Interactive plain-language codebase architecture and request-flow maps.",
+      "dependencies": [
+        "Node >=18; Claude Code or Codex; core scripts have no external dependencies; local browser for map."
+      ],
+      "supported_agents_documented": "Claude Code and Codex native plugins documented; others not established.",
+      "install_reference": "Claude /plugin marketplace add haydenschmitty/floorplan; Codex marketplace add then floorplan plugin (reference only)",
+      "cautions": "Uses the signed-in coding agent's plan; generated map and server are local by design, but agent still reads source. Review scope and never publish private maps. Compare with Graphify instead of installing both globally."
     },
     {
       "id": "apple-design",
       "name": "Apple Design",
       "category": "design",
-      "status": "candidate",
+      "status": "upstream-verified",
       "url": "https://github.com/dickwu/apple-design-skill",
-      "note": "Documented upstream of Apple Look; whether separate skill intended remains unconfirmed",
+      "note": "Upstream verified; intended separate skill identity remains unconfirmed. Possible distinct Emil Kowalski apple-design: https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/apple-design (MIT repository; owner confirmation required).",
       "license": {
-        "status": "unverified"
+        "status": "restricted-review",
+        "note": "Restricted/unclear redistribution: README attributes reproduced guidelines to Apple Inc.; no blanket OSS grant established for the corpus."
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "dickwu/apple-design-skill",
+        "commit": "0ee7d11f3dcd0225f56d6136799094b2d51f7a30",
+        "path": "README.md",
+        "blob_sha": "279fb20956f984901135d2cb89835c2c241da347",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md",
+          "https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md",
+          "https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/AGENTS.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Apple HIG-based UI and accessibility reviews across mobile and desktop frameworks.",
+      "dependencies": [
+        "SKILL.md and references; Node >=18 for optional HIG refresh script; skills CLI requires Node if used."
+      ],
+      "supported_agents_documented": "Claude Code, Codex, Cursor, Antigravity, OpenCode, Windsurf and skills-capable hosts documented.",
+      "install_reference": "npx skills add dickwu/apple-design-skill (reference only)",
+      "cautions": "This is verified upstream of installed Apple Look, not proof of a separate intended Apple Design entry. Another real project, Emil Kowalski's apple-design, is a distinct motion/design guide; owner must confirm intended identity. Avoid double-loading; do not mirror HIG corpus."
     },
     {
       "id": "humanizer",
       "name": "Humanizer",
       "category": "writing",
-      "status": "candidate",
+      "status": "upstream-verified",
       "url": "https://github.com/blader/humanizer",
-      "note": "Candidate match from vault",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "MIT"
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "blader/humanizer",
+        "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+        "path": "README.md",
+        "blob_sha": "86dc45f76a5755a85c57013088b38c6dd2e73e18",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/README.md",
+          "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE",
+          "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/AGENTS.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Edit AI-style prose toward natural, clear writing while retaining meaning.",
+      "dependencies": [
+        "Markdown skill; Node/npx only for skills CLI install; Claude plugin requires Claude Code >=2.1.142; no standalone inference runtime required for Markdown use."
+      ],
+      "supported_agents_documented": "Claude Code, Codex, Pi, Claude.ai/Desktop skill upload, Gemini CLI, GitHub Copilot, Windsurf and compatible skill hosts documented.",
+      "install_reference": "npx skills add blader/humanizer --agent codex (reference only)",
+      "cautions": "General editing aid, not proof of human authorship or a substitute for approved personal voice. Do not add false details or use to misrepresent authorship."
     },
     {
       "id": "ponytail",
       "name": "Ponytail",
       "category": "token-optimization",
-      "status": "candidate",
-      "url": "https://github.com/DietrichGebert/ponytail.git",
-      "note": "User-provided registry link",
+      "status": "upstream-verified",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "MIT"
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "DietrichGebert/ponytail",
+        "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+        "path": "INSTALL.md",
+        "blob_sha": "efb0deba75dbe947ebeab1a7bf480772e1c997bd",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/INSTALL.md",
+          "https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/LICENSE",
+          "https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/README.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Coding restraint and simplicity; reduce unnecessary code and overengineering.",
+      "dependencies": [
+        "Markdown rules; Node on PATH for Claude/Codex/Cursor lifecycle hooks; host-specific adapters; review hook trust."
+      ],
+      "supported_agents_documented": "Claude Code, Codex, OpenCode, Antigravity CLI, Cursor, Gemini, Copilot, Pi, Hermes and other documented adapters.",
+      "install_reference": "Codex marketplace add DietrichGebert/ponytail; review hooks before trust (reference only)",
+      "cautions": "Not a context proxy; benchmark output and correctness separately. Do not let brevity skip tests, security or requirements. Avoid ultra/default global mode until evaluated."
     },
     {
       "id": "headroom",
       "name": "Headroom",
       "category": "token-optimization",
-      "status": "candidate",
-      "url": "https://github.com/headroomlabs-ai/headroom.git",
-      "note": "User-provided registry link",
+      "status": "upstream-verified",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "Apache-2.0"
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "headroomlabs-ai/headroom",
+        "commit": "c9d7eae7e6254ff9864f1c1bd505ae1e37adca31",
+        "path": "README.md",
+        "blob_sha": "9752d595596e19aab55a9e920f6207ac28ac5fa1",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/headroomlabs-ai/headroom/blob/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31/README.md",
+          "https://github.com/headroomlabs-ai/headroom/blob/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31/LICENSE",
+          "https://github.com/headroomlabs-ai/headroom/blob/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31/pyproject.toml"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Context compression library, local proxy, MCP and optional cross-agent memory.",
+      "dependencies": [
+        "Python >=3.11; recommended isolated uv Python 3.13 for CLI; optional extras for proxy/ML/MCP; npm SDK library only; native/dependency packages per pyproject."
+      ],
+      "supported_agents_documented": "Claude Code, Codex, OpenCode, Cursor, Copilot, Aider and other wrappers; MCP-capable clients via server. Antigravity/T3 native integration not established.",
+      "install_reference": "uv tool install --python 3.13 'headroom-ai[all]' (reference only)",
+      "cautions": "Intercepts model requests and caches original content; optional learn/memory can alter instruction files. Review routes, provider auth, local cache and retention. Baseline before enabling; no stacking with Caveman proxy initially."
     },
     {
       "id": "token-optimizer",
       "name": "Token Optimizer",
       "category": "token-optimization",
-      "status": "candidate",
-      "url": "https://github.com/alexgreensh/token-optimizer.git",
-      "note": "User-provided registry link",
+      "status": "upstream-verified",
+      "url": "https://github.com/alexgreensh/token-optimizer",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "conditional-noncommercial",
+        "note": "PolyForm Noncommercial 1.0.0 + small-business permission; source-available, not unrestricted OSS."
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "alexgreensh/token-optimizer",
+        "commit": "9a8c35e209fdd9c62804e04bccfa5831acfd429c",
+        "path": "README.md",
+        "blob_sha": "66f352c741c001eee8ac3c99ba890d02a4b74d4d",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/alexgreensh/token-optimizer/blob/9a8c35e209fdd9c62804e04bccfa5831acfd429c/README.md",
+          "https://github.com/alexgreensh/token-optimizer/blob/9a8c35e209fdd9c62804e04bccfa5831acfd429c/LICENSE",
+          "https://github.com/alexgreensh/token-optimizer/blob/9a8c35e209fdd9c62804e04bccfa5831acfd429c/LICENSE-SMALL-BUSINESS.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Analyze token spend, context quality, compaction, tool-result archives and optimization opportunities.",
+      "dependencies": [
+        "Python >=3.9 for Python hooks; Python stdlib only for Claude/Codex documented; TypeScript adapters for OpenCode/OpenClaw; host-dependent hooks and install scripts."
+      ],
+      "supported_agents_documented": "Claude Code, Codex, OpenCode, OpenClaw, Hermes, Copilot, Pi; Antigravity beta documented.",
+      "install_reference": "Codex plugin marketplace add alexgreensh/token-optimizer (reference only)",
+      "cautions": "Pinned LICENSE-SMALL-BUSINESS.md requires BOTH fewer than 5 people AND revenue under USD 20k/month for internal business use. README summaries have used OR; follow actual license. Personal noncommercial use permitted; no business deployment until eligibility reviewed. Audit/measurement before active compression."
     },
     {
       "id": "caveman",
       "name": "Caveman",
       "category": "token-optimization",
-      "status": "candidate",
-      "url": "https://github.com/JuliusBrussee/caveman.git",
-      "note": "User-provided registry link",
+      "status": "upstream-verified",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "Apache-2.0 for repository from 3.0.0; older releases split MIT/BSL; cloud separate commercial service; third-party notices apply."
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "JuliusBrussee/caveman",
+        "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+        "path": "README.md",
+        "blob_sha": "70767a9ada4fce466e6d5343e298509176c7093f",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/JuliusBrussee/caveman/blob/e74a11ccdb38b98d15c9f9545787c907dd15f0ab/README.md",
+          "https://github.com/JuliusBrussee/caveman/blob/e74a11ccdb38b98d15c9f9545787c907dd15f0ab/LICENSING.md",
+          "https://github.com/JuliusBrussee/caveman/blob/e74a11ccdb38b98d15c9f9545787c907dd15f0ab/INSTALL.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Concise agent responses plus optional local proxy, compression, routing and tool-output optimizations.",
+      "dependencies": [
+        "Node >=18 for skills/hooks; Node >=22.13 for compression/routing CLI; Bun alternative for some file-based installs; host runtime requirements."
+      ],
+      "supported_agents_documented": "Claude Code, Codex, OpenCode, Gemini CLI, Antigravity CLI and other adapters documented.",
+      "install_reference": "See pinned INSTALL.md; select a single host and dry-run if later approved.",
+      "cautions": "CLI telemetry enabled by default; README documents opt-out. Cloud model routing sends full requests to separate service; keep cloud off and review telemetry. Some features can alter model routing/config. Test concise skill separately from proxy; avoid stacking compressors."
     },
     {
       "id": "claude-code-setup",
       "name": "Claude Code Setup",
       "category": "agent-setup",
-      "status": "candidate",
+      "status": "upstream-verified",
       "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
-      "note": "Candidate match from vault",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "Apache-2.0 (plugin-specific LICENSE)"
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "anthropics/claude-plugins-official",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "path": "plugins/claude-code-setup/README.md",
+        "blob_sha": "7a2a58d944c06b6052a036164b778b8c2a07f5b8",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/anthropics/claude-plugins-official/blob/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/claude-code-setup/README.md",
+          "https://github.com/anthropics/claude-plugins-official/blob/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/claude-code-setup/LICENSE"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Read-only project analysis recommending hooks, MCP, skills, subagents and commands.",
+      "dependencies": [
+        "Claude Code plugin-capable host; no additional runtime specified by plugin README; suggested tools have their own dependencies."
+      ],
+      "supported_agents_documented": "Claude Code only verified; not a native Codex/OpenCode/Antigravity plugin.",
+      "install_reference": "Claude Code /plugin install claude-code-setup@claude-plugins-official (reference only)",
+      "cautions": "Recommendations only; do not treat recommendations as authorization. Review suggested tools individually."
     },
     {
       "id": "task-observer",
       "name": "Task Observer",
       "category": "agent-setup",
-      "status": "candidate",
+      "status": "upstream-verified",
       "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
-      "note": "Candidate match from vault",
+      "note": "Exact upstream task-observer path verified; community ports not independently reviewed.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "CC BY 4.0; attribute Eoghan Henn and contributors; preserve attribution and indicate changes."
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "rebelytics/one-skill-to-rule-them-all",
+        "commit": "49d3c488af6311963e18e1a4fd9c309ff3c61b80",
+        "path": "README.md",
+        "blob_sha": "97f4c96519e696f3fdede81879562c95325b9826",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/README.md",
+          "https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/LICENSE",
+          "https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/skills/task-observer/SKILL.md",
+          "https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/skills/task-observer/references/environments.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Record task corrections and repeated workflows; propose staged skill improvements for review.",
+      "dependencies": [
+        "Full skills/task-observer/ bundle, references and Bash helpers; local writable workspace, Node for documented skills CLI install; Windows Bash path considerations."
+      ],
+      "supported_agents_documented": "Claude apps/Cowork and Claude Code explicitly documented; Codex and OpenCode community ports based on older versions (not equivalent/current native support).",
+      "install_reference": "npx skills@1.8.1 add rebelytics/one-skill-to-rule-them-all --skill task-observer (reference only)",
+      "cautions": "Captures observations; normal operation documented as local. Keep private review log scoped, exclude secrets, do not export observations or activate staged changes without approval."
     },
     {
       "id": "vercel-agent-desktop",
       "name": "Vercel Agent Desktop",
       "category": "agent-setup",
-      "status": "candidate",
+      "status": "upstream-verified",
       "url": "https://github.com/vercel-labs/agent-desktop",
-      "note": "Registry link; compatibility and exact source unverified",
+      "note": "Upstream identity and documentation verified at pinned commit; not installed or tested.",
       "license": {
-        "status": "unverified"
+        "status": "documented",
+        "note": "Apache-2.0"
       },
-      "runtime_test": "pending"
+      "runtime_test": "pending",
+      "upstream_review": {
+        "repository": "vercel-labs/agent-desktop",
+        "commit": "ce2ddf07226346818de2a1c6bae9869cfad142df",
+        "path": "docs/install.md",
+        "blob_sha": "ca83283049a2f287ec8ac8ef9760cd7102e4e563",
+        "reviewed": "2026-11-26",
+        "evidence": [
+          "https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/docs/install.md",
+          "https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/LICENSE",
+          "https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/README.md",
+          "https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/skills/agent-desktop/SKILL.md"
+        ],
+        "scope": "Pinned upstream documentation and reported requirements; no executable audit or runtime test"
+      },
+      "purpose": "Native desktop UI observation and operation through CLI/accessibility trees.",
+      "dependencies": [
+        "Node >=18 for npm distribution with native binaries; macOS accessibility and optionally screen recording/automation permissions; Linux graphical session with AT-SPI; source builds Rust 1.89 and C toolchain."
+      ],
+      "supported_agents_documented": "Any agent capable of invoking local CLI; skills CLI package available. Named T3/Perplexity integrations not verified; host sandbox/permissions determine usability.",
+      "install_reference": "npm install -g agent-desktop; npx skills add vercel-labs/agent-desktop --skill agent-desktop (reference only)",
+      "cautions": "High-impact desktop permissions; only enable on user-approved machine, observe/confirm sensitive actions, no credentials capture. No global installation."
     },
     {
       "id": "my-writing-style",

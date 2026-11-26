@@ -1,22 +1,22 @@
 # Skill catalogue
 
-| Category | Skill | Status | Reference |
+| Category | Skill | Evidence state | Source |
 |---|---|---|---|
-| design | Apple Look | source-verified | [Source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md) |
-| design | Apple Motion | source-verified | [Source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-motion/SKILL.md) |
-| design | UX Audit | source-verified | [Source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/ux-audit/SKILL.md) |
-| codebase-maps | Graphify | source-verified | [Source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md) |
-| codebase-maps | Claude Mem | candidate | Link pending |
-| codebase-maps | Floorplan | candidate | [Candidate](https://github.com/haydenschmitty/floorplan) |
-| design | Apple Design | candidate | [Candidate](https://github.com/dickwu/apple-design-skill) |
-| writing | Humanizer | candidate | [Candidate](https://github.com/blader/humanizer) |
-| token-optimization | Ponytail | candidate | [Candidate](https://github.com/DietrichGebert/ponytail.git) |
-| token-optimization | Headroom | candidate | [Candidate](https://github.com/headroomlabs-ai/headroom.git) |
-| token-optimization | Token Optimizer | candidate | [Candidate](https://github.com/alexgreensh/token-optimizer.git) |
-| token-optimization | Caveman | candidate | [Candidate](https://github.com/JuliusBrussee/caveman.git) |
-| agent-setup | Claude Code Setup | candidate | [Candidate](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) |
-| agent-setup | Task Observer | candidate | [Candidate](https://github.com/rebelytics/one-skill-to-rule-them-all) |
-| agent-setup | Vercel Agent Desktop | candidate | [Candidate](https://github.com/vercel-labs/agent-desktop) |
-| writing | My Writing Style | draft | [Source](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/main/SKILL.md) |
+| design | Apple Look | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md) |
+| design | Apple Motion | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-motion/SKILL.md) |
+| design | UX Audit | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/ux-audit/SKILL.md) |
+| codebase-maps | Graphify | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md) |
+| codebase-maps | Claude Mem | upstream-verified | [Pinned documentation](https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/README.md) |
+| codebase-maps | Floorplan | upstream-verified | [Pinned documentation](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/README.md) |
+| design | Apple Design | upstream-verified | [Pinned documentation](https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md) |
+| writing | Humanizer | upstream-verified | [Pinned documentation](https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/README.md) |
+| token-optimization | Ponytail | upstream-verified | [Pinned documentation](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/INSTALL.md) |
+| token-optimization | Headroom | upstream-verified | [Pinned documentation](https://github.com/headroomlabs-ai/headroom/blob/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31/README.md) |
+| token-optimization | Token Optimizer | upstream-verified | [Pinned documentation](https://github.com/alexgreensh/token-optimizer/blob/9a8c35e209fdd9c62804e04bccfa5831acfd429c/README.md) |
+| token-optimization | Caveman | upstream-verified | [Pinned documentation](https://github.com/JuliusBrussee/caveman/blob/e74a11ccdb38b98d15c9f9545787c907dd15f0ab/README.md) |
+| agent-setup | Claude Code Setup | upstream-verified | [Pinned documentation](https://github.com/anthropics/claude-plugins-official/blob/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/claude-code-setup/README.md) |
+| agent-setup | Task Observer | upstream-verified | [Pinned documentation](https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/README.md) |
+| agent-setup | Vercel Agent Desktop | upstream-verified | [Pinned documentation](https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/docs/install.md) |
+| writing | My Writing Style | draft | [Local or draft source](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/main/SKILL.md) |
 
-Full pinned provenance and dependency notes: [registry.json](../registry.json). Source-verified is not installed/tested in other agents. Candidate URLs are retained from the Obsidian registry, not newly verified. Apple Design is the upstream documented for Apple Look, not established as a separate installed skill.
+[Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one draft. Apple Design is a possible duplicate of Apple Look; identity still requires confirmation. All runtime checks pending. No third-party installation.

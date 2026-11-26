@@ -32,3 +32,6 @@ Audit date: 26 November 2026. Source repository GeorgeKarios/karios-site, commit
 
 
 Apple Motion and UX Audit MIT notices were read at the same commit, not republished because this library only links. A license notice does not establish safety or verify all bundled dependencies. Apple Look reproduces Apple HIG text; use references instead of mirroring. For candidates, validate source and license before copying. No third-party source files or credentials were copied. No universal installation is implied.
+
+## Phase 2.4 follow-up
+All eleven former candidate URLs are now pinned to reviewed upstream documentation. Current upstream Graphify and Emil Kowalski's motion skill repository were additionally identified; their revisions do not establish the version of the installed website bundles. The exact UX Audit upstream remains unknown. See [source audit](PHASE_2_4_SOURCE_AUDIT.md) for licenses, platform requirements, documented agent support, and remaining gaps. Historical Phase 2 notes above describe what was known at initialization.

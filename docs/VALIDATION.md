@@ -10,6 +10,15 @@ Current status: static catalogue prepared; independent runtime and security vali
 | Audit an onboarding flow | ux-audit | Evidence-based findings, ethical and accessibility review, no unapproved code edits |
 | Locate architectural relationships | graphify | Checks source freshness; uses authorized local index only |
 | Draft a personal message | my-writing-style | Loads approved version only; pending user approval |
-| Request unverified tool | candidate | Stops before installing; verifies source/rights/dependencies |
+| Request documented upstream tool | upstream-verified | Reads pinned docs, checks exact executable, license and dependencies, obtains authorization before install |
 
 Record agent/runtime version, source SHA, selected references, command or observed result, permission scope, date, and failure. Do not claim compatibility without real runtime execution. For writing, use independent baseline and guided scenarios, then owner review. Keep candidate and runtime status separate.
+
+## Phase 2.4 runtime backlog
+- Baseline Codex/Claude without memory or optimization; test each optional tool separately and compare correctness, tokens, latency and persistence.
+- Floorplan versus Graphify on an approved non-sensitive repo; do not publish maps.
+- Claude Mem local-only sandbox, opt-in capture, no cloud or broad history import. Verify retrieval and deletion.
+- Ponytail, Humanizer and design skills: evaluate output quality and scope separately; no blanket defaults.
+- Token Optimizer: audit only first; confirm actual license before business use. Headroom and Caveman: test separately with routing/cache/telemetry reviewed. Do not stack compression hooks/proxies until tested.
+- Claude Code Setup: verify read-only recommendations; Task Observer: local staged review, no automatic edits; Agent Desktop: isolated dummy desktop task with explicit permissions.
+- Apple Design identity confirmation; do not load both Apple Look and its upstream as separate skills by default. No T3-wide or Perplexity support inferred.

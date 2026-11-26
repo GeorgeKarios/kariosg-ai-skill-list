@@ -9,4 +9,4 @@ Private reusable skill catalogue for the [Central Brain](https://github.com/Geor
 - [Provenance and licenses](docs/PROVENANCE.md) — what was inspected and what remains uncertain.
 - [Runtime validation](docs/VALIDATION.md) — tests for Phase 3.
 
-Four installed source files were verified at personal website commit 04580e266a4053dc098e3d4384baa5c2fdd873be. Eleven existing registry entries remain candidates (including Apple Design as a possible alias), plus one draft personal writing skill. Verification of a path is not a security review or an installation. No runtime tests have been run.
+Four installed source files remain pinned; all eleven formerly candidate upstream projects now have pinned documentation reviews, with Apple Design identity ambiguity noted. One private writing skill remains draft. See [Phase 2.4 source audit](docs/PHASE_2_4_SOURCE_AUDIT.md). No runtime tests, installations or paid-service activation.
