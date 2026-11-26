@@ -500,9 +500,9 @@
       "source": {
         "repository": "GeorgeKarios/karios-writting-style-skill",
         "branch": "main",
-        "commit": "e3b3248aefb846ae972edd1f04e44af1450e309b",
+        "commit": "5eb35d02d7f34049b08711224cea0fa40dae5f4c",
         "path": "SKILL.md",
-        "blob_sha": "e4368db9b533a4f16af2c6aec15e4479699a7f1e"
+        "blob_sha": "ae63ddc5f64b53a928e7c73a46e7132ddddd129d"
       },
       "license": {
         "status": "private-user-material",
@@ -515,7 +515,9 @@
         "accepted_examples": 6,
         "review_path": "reviews/2026-11-26-phase-2-5.md",
         "status": "approved",
-        "claude_guided_examples_approved": 3
+        "claude_guided_examples_approved": 3,
+        "codex_guided_examples_approved": 2,
+        "codex_guided_examples_close": 1
       },
       "supported_agents_documented": "Portable Markdown instructions; actual loading and behavior must be tested separately in each agent. No runtime verified.",
       "runtime_evidence": {
@@ -528,6 +530,16 @@
           "minimal_edit": "pass",
           "remaining": "updated revision regression, false-claim redesign, AI/technology case, Erasmus routing, conflict register, broader samples",
           "review": "https://github.com/GeorgeKarios/karios-writting-style-skill/blob/e3b3248aefb846ae972edd1f04e44af1450e309b/reviews/2026-11-26-phase-3-4-claude.md"
+        },
+        "codex": {
+          "status": "partial-pass",
+          "platform": "Windows",
+          "launcher": "direct Codex CLI",
+          "tested_commit": "e3b3248aefb846ae972edd1f04e44af1450e309b",
+          "owner_approved_guided_examples": 2,
+          "owner_close": 1,
+          "remaining": "approval of revised AI/technology draft, Erasmus and conflict guided cases, updated revision regression, broader samples",
+          "review": "https://github.com/GeorgeKarios/karios-writting-style-skill/blob/5eb35d02d7f34049b08711224cea0fa40dae5f4c/reviews/2026-11-26-phase-3-3-codex.md"
         }
       }
     }
