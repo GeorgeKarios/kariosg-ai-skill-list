@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed": "2026-11-26",
-  "policy": "Reference catalogue, not installation manifest. source-verified = pinned installed skill file read; upstream-verified = pinned public documentation inspected (not execution or security audit); draft = not approved. Licenses, scope, runtime tests and identity ambiguity are separate. No installation authorized.",
+  "policy": "Reference catalogue, not installation manifest. source-verified = pinned installed skill file read; upstream-verified = pinned public documentation inspected (not execution or security audit); draft = not approved; owner-approved = writing content approved, runtime compatibility not implied. Licenses, scope, runtime tests and identity ambiguity are separate. No installation authorized.",
   "skills": [
     {
       "id": "apple-look",
@@ -496,18 +496,27 @@
       "id": "my-writing-style",
       "name": "My Writing Style",
       "category": "writing",
-      "status": "draft",
+      "status": "owner-approved",
       "source": {
         "repository": "GeorgeKarios/karios-writting-style-skill",
         "branch": "main",
-        "path": "SKILL.md"
+        "commit": "02ad294217e28a1fc236ac71cf41414a0b4d9c5b",
+        "path": "SKILL.md",
+        "blob_sha": "9a02859763edaca4758234144331ae7cd5fd4fb1"
       },
       "license": {
         "status": "private-user-material",
         "note": "Do not redistribute personal voice data or examples."
       },
-      "load": "Read draft and audience-specific reference only for writing in owner's voice. User validation pending.",
-      "runtime_test": "pending"
+      "load": "Owner-approved content for requested personal writing tasks; read audience-specific reference and original Erasmus guide as relevant and authorized. Automatic activation awaits runtime tests.",
+      "runtime_test": "pending",
+      "owner_review": {
+        "date": "2026-11-26",
+        "accepted_examples": 6,
+        "review_path": "reviews/2026-11-26-phase-2-5.md",
+        "status": "approved"
+      },
+      "supported_agents_documented": "Portable Markdown instructions; actual loading and behavior must be tested separately in each agent. No runtime verified."
     }
   ]
 }

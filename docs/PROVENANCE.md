@@ -35,3 +35,6 @@ Apple Motion and UX Audit MIT notices were read at the same commit, not republis
 
 ## Phase 2.4 follow-up
 All eleven former candidate URLs are now pinned to reviewed upstream documentation. Current upstream Graphify and Emil Kowalski's motion skill repository were additionally identified; their revisions do not establish the version of the installed website bundles. The exact UX Audit upstream remains unknown. See [source audit](PHASE_2_4_SOURCE_AUDIT.md) for licenses, platform requirements, documented agent support, and remaining gaps. Historical Phase 2 notes above describe what was known at initialization.
+
+## Phase 2.6 verification
+All 17 pinned primary evidence files for the 15 non-personal entries were reopened and matched their stored blob SHAs. This covers 4 local skill files, 11 former candidate upstream documents and 2 additional upstream documents (Graphify and Apple Motion). Auxiliary references and transitive dependencies were not exhaustively audited. The personal writing content has owner approval and is now pinned to 02ad294217e28a1fc236ac71cf41414a0b4d9c5b; original Erasmus guide remains unchanged. All runtime tests remain pending.

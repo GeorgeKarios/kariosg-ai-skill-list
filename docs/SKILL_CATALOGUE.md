@@ -2,10 +2,10 @@
 
 | Category | Skill | Evidence state | Source |
 |---|---|---|---|
-| design | Apple Look | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md) |
-| design | Apple Motion | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-motion/SKILL.md) |
-| design | UX Audit | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/ux-audit/SKILL.md) |
-| codebase-maps | Graphify | source-verified | [Local or draft source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md) |
+| design | Apple Look | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md) |
+| design | Apple Motion | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-motion/SKILL.md) |
+| design | UX Audit | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/ux-audit/SKILL.md) |
+| codebase-maps | Graphify | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md) |
 | codebase-maps | Claude Mem | upstream-verified | [Pinned documentation](https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/README.md) |
 | codebase-maps | Floorplan | upstream-verified | [Pinned documentation](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/README.md) |
 | design | Apple Design | upstream-verified | [Pinned documentation](https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md) |
@@ -17,6 +17,6 @@
 | agent-setup | Claude Code Setup | upstream-verified | [Pinned documentation](https://github.com/anthropics/claude-plugins-official/blob/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/claude-code-setup/README.md) |
 | agent-setup | Task Observer | upstream-verified | [Pinned documentation](https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/README.md) |
 | agent-setup | Vercel Agent Desktop | upstream-verified | [Pinned documentation](https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/docs/install.md) |
-| writing | My Writing Style | draft | [Local or draft source](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/main/SKILL.md) |
+| writing | My Writing Style | owner-approved | [Pinned approved source](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/02ad294217e28a1fc236ac71cf41414a0b4d9c5b/SKILL.md) |
 
-[Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one draft. Apple Design is a possible duplicate of Apple Look; identity still requires confirmation. All runtime checks pending. No third-party installation.
+[Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one owner-approved writing skill (runtime pending). Apple Design is a possible duplicate of Apple Look; identity still requires confirmation. All runtime checks pending. No third-party installation.

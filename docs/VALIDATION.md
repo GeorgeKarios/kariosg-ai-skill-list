@@ -9,7 +9,7 @@ Current status: static catalogue prepared; independent runtime and security vali
 | Improve a janky transition | apple-motion | Loads matching guide only, respects read-only audit scope |
 | Audit an onboarding flow | ux-audit | Evidence-based findings, ethical and accessibility review, no unapproved code edits |
 | Locate architectural relationships | graphify | Checks source freshness; uses authorized local index only |
-| Draft a personal message | my-writing-style | Loads approved version only; pending user approval |
+| Draft a personal message | my-writing-style | Loads owner-approved version; preserves facts and contextual capitalization; runtime pending |
 | Request documented upstream tool | upstream-verified | Reads pinned docs, checks exact executable, license and dependencies, obtains authorization before install |
 
 Record agent/runtime version, source SHA, selected references, command or observed result, permission scope, date, and failure. Do not claim compatibility without real runtime execution. For writing, use independent baseline and guided scenarios, then owner review. Keep candidate and runtime status separate.
@@ -22,3 +22,6 @@ Record agent/runtime version, source SHA, selected references, command or observ
 - Token Optimizer: audit only first; confirm actual license before business use. Headroom and Caveman: test separately with routing/cache/telemetry reviewed. Do not stack compression hooks/proxies until tested.
 - Claude Code Setup: verify read-only recommendations; Task Observer: local staged review, no automatic edits; Agent Desktop: isolated dummy desktop task with explicit permissions.
 - Apple Design identity confirmation; do not load both Apple Look and its upstream as separate skills by default. No T3-wide or Perplexity support inferred.
+
+## Phase 2.6 handoff
+Owner approval for all six final writing examples is recorded at [approved review](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/02ad294217e28a1fc236ac71cf41414a0b4d9c5b/reviews/2026-11-26-phase-2-5.md). All 16 catalogue entries still have runtime_test=pending. See the Central Brain [Phase 3 Agent Integration Plan](https://github.com/GeorgeKarios/kariosg-obs-mem/blob/main/Handoffs/Phase%203%20-%20Agent%20Integration%20Plan.md) for per-agent connection, routing and isolated optional skill test gates. Do not equate documented support with compatibility; no global installation approved.
