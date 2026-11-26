@@ -500,9 +500,9 @@
       "source": {
         "repository": "GeorgeKarios/karios-writting-style-skill",
         "branch": "main",
-        "commit": "5eb35d02d7f34049b08711224cea0fa40dae5f4c",
+        "commit": "82c8a14b363e7729f75651befd2bf8d9131fc157",
         "path": "SKILL.md",
-        "blob_sha": "ae63ddc5f64b53a928e7c73a46e7132ddddd129d"
+        "blob_sha": "8f1ba5eb7df5f478fab9c488c7803abf8d490d8a"
       },
       "license": {
         "status": "private-user-material",
@@ -516,8 +516,11 @@
         "review_path": "reviews/2026-11-26-phase-2-5.md",
         "status": "approved",
         "claude_guided_examples_approved": 3,
-        "codex_guided_examples_approved": 2,
-        "codex_guided_examples_close": 1
+        "codex_guided_examples_approved": 3,
+        "codex_guided_examples_close": 1,
+        "codex_initial_approved": 2,
+        "codex_corrected_approved": 1,
+        "codex_final_pending": 0
       },
       "supported_agents_documented": "Portable Markdown instructions; actual loading and behavior must be tested separately in each agent. No runtime verified.",
       "runtime_evidence": {
@@ -536,10 +539,12 @@
           "platform": "Windows",
           "launcher": "direct Codex CLI",
           "tested_commit": "e3b3248aefb846ae972edd1f04e44af1450e309b",
-          "owner_approved_guided_examples": 2,
+          "owner_approved_guided_examples": 3,
           "owner_close": 1,
-          "remaining": "approval of revised AI/technology draft, Erasmus and conflict guided cases, updated revision regression, broader samples",
-          "review": "https://github.com/GeorgeKarios/karios-writting-style-skill/blob/5eb35d02d7f34049b08711224cea0fa40dae5f4c/reviews/2026-11-26-phase-3-3-codex.md"
+          "remaining": "Erasmus and conflict guided cases, updated revision regression, broader samples",
+          "review": "https://github.com/GeorgeKarios/karios-writting-style-skill/blob/82c8a14b363e7729f75651befd2bf8d9131fc157/reviews/2026-11-26-phase-3-3-codex.md",
+          "owner_initial_approved": 2,
+          "owner_corrected_approved": 1
         }
       }
     }

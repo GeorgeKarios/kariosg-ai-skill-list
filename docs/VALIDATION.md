@@ -28,4 +28,4 @@ Owner approval for all six final writing examples is recorded at [approved revie
 
 Phase 3.4: [Claude Code writing review](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/e3b3248aefb846ae972edd1f04e44af1450e309b/reviews/2026-11-26-phase-3-4-claude.md). Three guided examples approved, minimal edit passed; loading verified on previous skill revision. Updated revision regression and wider test coverage pending. No global installation.
 
-Phase 3.3: [Codex writing review](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/5eb35d02d7f34049b08711224cea0fa40dae5f4c/reviews/2026-11-26-phase-3-3-codex.md). Two guided examples approved, one close; corrected draft approval and two blocked guided cases pending. Updated revision regression and broader tests pending.
+Phase 3.3: [Codex writing review](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/82c8a14b363e7729f75651befd2bf8d9131fc157/reviews/2026-11-26-phase-3-3-codex.md). All three completed examples approved (two unchanged, one after correction); two blocked guided cases pending. Updated revision regression and broader tests pending.
