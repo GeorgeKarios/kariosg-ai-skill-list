@@ -1,0 +1,34 @@
+# Source provenance and redistribution
+
+Audit date: 26 November 2026. Source repository GeorgeKarios/karios-site, commit 04580e266a4053dc098e3d4384baa5c2fdd873be. The four source entries were read at that commit. Full directory sizes observed: Apple Look 130 files, Apple Motion 15, UX Audit 42, Graphify 9. Manifest has pinned skill blob SHA and root path. The whole directory's contents and individual dependencies were not audited.
+
+## Apple Look
+- [Pinned skill](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md)
+- Source blob: 1c405d0e2d9145e14ad833f0c6b35c80a068de58
+- README attributes HIG text to Apple Inc.; no separate LICENSE in installed root observed. Do not copy HIG corpus or assume redistribution rights.
+- Read SKILL.md, then only relevant references; use framework-specific guidance. Existing bundle has 130 files; root alone is insufficient.
+- Required resources: references/ as directed by SKILL.md.
+
+## Apple Motion
+- [Pinned skill](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-motion/SKILL.md)
+- Source blob: c20ab372f95ce2cd9e6fe89f571ceb17151e8270
+- Installed LICENSE states MIT, copyright 2026 Emil Kowalski; preserve notice and review bundled material before redistribution.
+- Select one of eight guides in guides/ for the request. Preserve read-only audit constraints.
+- Required resources: guides/ and their referenced recipe/audit files.
+
+## UX Audit
+- [Pinned skill](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/ux-audit/SKILL.md)
+- Source blob: 27fc5b2c0ff7d10636bba0296057c30bd1061cd3
+- Installed LICENSE states MIT, copyright 2026 ioannis100. Preserve notice; exact upstream identity not independently confirmed.
+- Use relevant audit roles and evidence; retain ethics gate. Do not dispatch tools or change code without authorization.
+- Required resources: agents/ and references/ as directed.
+
+## Graphify
+- [Pinned skill](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md)
+- Source blob: 32eb5e64eed8b2eb54dae8eb691c58bbfde9c153
+- No LICENSE in installed skill root observed; verify upstream and bundled dependencies.
+- Read SKILL.md for exact command and dependency selection. Existing graph outputs are derived; verify freshness. Do not upload private content to external embedding services.
+- Required resources: runtime/dependencies specified by source; not installed or tested here.
+
+
+Apple Motion and UX Audit MIT notices were read at the same commit, not republished because this library only links. A license notice does not establish safety or verify all bundled dependencies. Apple Look reproduces Apple HIG text; use references instead of mirroring. For candidates, validate source and license before copying. No third-party source files or credentials were copied. No universal installation is implied.

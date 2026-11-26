@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-11-26",
+  "policy": "Source reference catalog; not an installation manifest. Source-verified means actual source file and pinned commit were read, not runtime validated. Candidates must be verified before use. Draft voice skill not approved for global deployment.",
+  "skills": [
+    {
+      "id": "apple-look",
+      "name": "Apple Look",
+      "category": "design",
+      "status": "source-verified",
+      "source": {
+        "repository": "GeorgeKarios/karios-site",
+        "commit": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "path": ".claude/skills/apple-look/SKILL.md",
+        "blob_sha": "1c405d0e2d9145e14ad833f0c6b35c80a068de58",
+        "root": ".claude/skills/apple-look/"
+      },
+      "upstream": "https://github.com/dickwu/apple-design-skill",
+      "license": {
+        "status": "restricted-review",
+        "note": "README attributes HIG text to Apple Inc.; no separate LICENSE in installed root observed. Do not copy HIG corpus or assume redistribution rights."
+      },
+      "load": "Read SKILL.md, then only relevant references; use framework-specific guidance. Existing bundle has 130 files; root alone is insufficient.",
+      "dependencies": [
+        "references/ as directed by SKILL.md"
+      ],
+      "runtime_test": "pending"
+    },
+    {
+      "id": "apple-motion",
+      "name": "Apple Motion",
+      "category": "design",
+      "status": "source-verified",
+      "source": {
+        "repository": "GeorgeKarios/karios-site",
+        "commit": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "path": ".claude/skills/apple-motion/SKILL.md",
+        "blob_sha": "c20ab372f95ce2cd9e6fe89f571ceb17151e8270",
+        "root": ".claude/skills/apple-motion/"
+      },
+      "upstream": null,
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "Installed LICENSE states MIT, copyright 2026 Emil Kowalski; preserve notice and review bundled material before redistribution.",
+        "path": ".claude/skills/apple-motion/LICENSE",
+        "blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b"
+      },
+      "load": "Select one of eight guides in guides/ for the request. Preserve read-only audit constraints.",
+      "dependencies": [
+        "guides/ and their referenced recipe/audit files"
+      ],
+      "runtime_test": "pending"
+    },
+    {
+      "id": "ux-audit",
+      "name": "UX Audit",
+      "category": "design",
+      "status": "source-verified",
+      "source": {
+        "repository": "GeorgeKarios/karios-site",
+        "commit": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "path": ".claude/skills/ux-audit/SKILL.md",
+        "blob_sha": "27fc5b2c0ff7d10636bba0296057c30bd1061cd3",
+        "root": ".claude/skills/ux-audit/"
+      },
+      "upstream": null,
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "Installed LICENSE states MIT, copyright 2026 ioannis100. Preserve notice; exact upstream identity not independently confirmed.",
+        "path": ".claude/skills/ux-audit/LICENSE",
+        "blob_sha": "abb2d273961cb693856b8549ad79b0873d156b01"
+      },
+      "load": "Use relevant audit roles and evidence; retain ethics gate. Do not dispatch tools or change code without authorization.",
+      "dependencies": [
+        "agents/ and references/ as directed"
+      ],
+      "runtime_test": "pending"
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "category": "codebase-maps",
+      "status": "source-verified",
+      "source": {
+        "repository": "GeorgeKarios/karios-site",
+        "commit": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "path": ".claude/skills/graphify/SKILL.md",
+        "blob_sha": "32eb5e64eed8b2eb54dae8eb691c58bbfde9c153",
+        "root": ".claude/skills/graphify/"
+      },
+      "upstream": "https://github.com/Graphify-Labs/graphify",
+      "upstream_status": "user-provided link; not independently matched to installed revision",
+      "license": {
+        "status": "unverified",
+        "note": "No LICENSE in installed skill root observed; verify upstream and bundled dependencies."
+      },
+      "load": "Read SKILL.md for exact command and dependency selection. Existing graph outputs are derived; verify freshness. Do not upload private content to external embedding services.",
+      "dependencies": [
+        "runtime/dependencies specified by source; not installed or tested here"
+      ],
+      "runtime_test": "pending"
+    },
+    {
+      "id": "claude-mem",
+      "name": "Claude Mem",
+      "category": "codebase-maps",
+      "status": "candidate",
+      "url": null,
+      "note": "Link pending",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "floorplan",
+      "name": "Floorplan",
+      "category": "codebase-maps",
+      "status": "candidate",
+      "url": "https://github.com/haydenschmitty/floorplan",
+      "note": "User-provided registry link",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "apple-design",
+      "name": "Apple Design",
+      "category": "design",
+      "status": "candidate",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "note": "Documented upstream of Apple Look; whether separate skill intended remains unconfirmed",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "humanizer",
+      "name": "Humanizer",
+      "category": "writing",
+      "status": "candidate",
+      "url": "https://github.com/blader/humanizer",
+      "note": "Candidate match from vault",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "ponytail",
+      "name": "Ponytail",
+      "category": "token-optimization",
+      "status": "candidate",
+      "url": "https://github.com/DietrichGebert/ponytail.git",
+      "note": "User-provided registry link",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "category": "token-optimization",
+      "status": "candidate",
+      "url": "https://github.com/headroomlabs-ai/headroom.git",
+      "note": "User-provided registry link",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "token-optimizer",
+      "name": "Token Optimizer",
+      "category": "token-optimization",
+      "status": "candidate",
+      "url": "https://github.com/alexgreensh/token-optimizer.git",
+      "note": "User-provided registry link",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "caveman",
+      "name": "Caveman",
+      "category": "token-optimization",
+      "status": "candidate",
+      "url": "https://github.com/JuliusBrussee/caveman.git",
+      "note": "User-provided registry link",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "claude-code-setup",
+      "name": "Claude Code Setup",
+      "category": "agent-setup",
+      "status": "candidate",
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
+      "note": "Candidate match from vault",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "task-observer",
+      "name": "Task Observer",
+      "category": "agent-setup",
+      "status": "candidate",
+      "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+      "note": "Candidate match from vault",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "vercel-agent-desktop",
+      "name": "Vercel Agent Desktop",
+      "category": "agent-setup",
+      "status": "candidate",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "note": "Registry link; compatibility and exact source unverified",
+      "license": {
+        "status": "unverified"
+      },
+      "runtime_test": "pending"
+    },
+    {
+      "id": "my-writing-style",
+      "name": "My Writing Style",
+      "category": "writing",
+      "status": "draft",
+      "source": {
+        "repository": "GeorgeKarios/karios-writting-style-skill",
+        "branch": "main",
+        "path": "SKILL.md"
+      },
+      "license": {
+        "status": "private-user-material",
+        "note": "Do not redistribute personal voice data or examples."
+      },
+      "load": "Read draft and audience-specific reference only for writing in owner's voice. User validation pending.",
+      "runtime_test": "pending"
+    }
+  ]
+}
