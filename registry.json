@@ -500,9 +500,9 @@
       "source": {
         "repository": "GeorgeKarios/karios-writting-style-skill",
         "branch": "main",
-        "commit": "02ad294217e28a1fc236ac71cf41414a0b4d9c5b",
+        "commit": "e3b3248aefb846ae972edd1f04e44af1450e309b",
         "path": "SKILL.md",
-        "blob_sha": "9a02859763edaca4758234144331ae7cd5fd4fb1"
+        "blob_sha": "e4368db9b533a4f16af2c6aec15e4479699a7f1e"
       },
       "license": {
         "status": "private-user-material",
@@ -514,9 +514,22 @@
         "date": "2026-11-26",
         "accepted_examples": 6,
         "review_path": "reviews/2026-11-26-phase-2-5.md",
-        "status": "approved"
+        "status": "approved",
+        "claude_guided_examples_approved": 3
       },
-      "supported_agents_documented": "Portable Markdown instructions; actual loading and behavior must be tested separately in each agent. No runtime verified."
+      "supported_agents_documented": "Portable Markdown instructions; actual loading and behavior must be tested separately in each agent. No runtime verified.",
+      "runtime_evidence": {
+        "claude_code": {
+          "status": "partial-pass",
+          "platform": "Windows",
+          "launcher": "direct Claude CLI",
+          "tested_commit": "02ad294217e28a1fc236ac71cf41414a0b4d9c5b",
+          "owner_approved_guided_examples": 3,
+          "minimal_edit": "pass",
+          "remaining": "updated revision regression, false-claim redesign, AI/technology case, Erasmus routing, conflict register, broader samples",
+          "review": "https://github.com/GeorgeKarios/karios-writting-style-skill/blob/e3b3248aefb846ae972edd1f04e44af1450e309b/reviews/2026-11-26-phase-3-4-claude.md"
+        }
+      }
     }
   ]
 }
