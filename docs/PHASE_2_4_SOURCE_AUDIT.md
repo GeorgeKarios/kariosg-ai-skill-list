@@ -120,3 +120,8 @@
 
 ## Recommended sequence (proposal, not installed)
 Phase 3: establish base Central Brain access without automatic memory or token proxies. Evaluate Floorplan/Graphify on limited repository; selective design skill loading; then audit token use. Test Claude Mem and Task Observer independently only with explicit scoped capture approval; do not replace GitHub authority. Headroom and Caveman overlap in compression, routing and memory; test one at a time. Ponytail changes coding behavior; Humanizer overlaps personal writing. Vercel Agent Desktop requires distinct user-controlled permission review. Claude Code Setup is Claude-specific. Runtime compatibility with T3 providers and all intended agents remains unverified.
+
+## Update 29 Nov 2026 (Central Brain B37 and B28)
+- Graphify: the installed version is now established: graphifyy 0.9.121 from upstream commit `0f22ae76` (v0.9.121 plus 5 commits); all installed skill files match it. The website copy is an older upstream snapshot. See [provenance](PROVENANCE.md).
+- Apple Design versus Apple Look: resolved from the source trees. Apple Look is a local adaptation of dickwu/apple-design-skill (128 of 130 files identical), so the Apple Design entry is its upstream, not a separate skill. The owner's original candidate link was the dickwu repository. Emil Kowalski's apple-design guide is a different project and is not catalogued.
+- Still open (no installation implied): runtime tests for every entry; exact upstream revisions of the Apple Motion and UX Audit bundles; redistribution of the Apple HIG corpus (Apple Inc.); review of scripts/pull-hig.mjs before any run.

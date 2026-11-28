@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-11-29",
   "policy": "Reference catalogue, not installation manifest. source-verified = pinned installed skill file read; upstream-verified = pinned public documentation inspected (not execution or security audit); draft = not approved; owner-approved = writing content approved, runtime compatibility not implied. Licenses, scope, runtime tests and identity ambiguity are separate. No installation authorized.",
   "skills": [
     {
@@ -18,14 +18,20 @@
       "upstream": "https://github.com/dickwu/apple-design-skill",
       "license": {
         "status": "restricted-review",
-        "note": "README attributes HIG text to Apple Inc.; no separate LICENSE in installed root observed. Do not copy HIG corpus or assume redistribution rights."
+        "note": "Upstream added an MIT License (copyright 2026 Peilin Wu) on 27 Nov 2026 (ab027f0), after the revision the installed copy matches; its README states the MIT License does not apply to the Apple guideline text in references/hig/, which belongs to Apple Inc. The installed root has no LICENSE file. Do not copy or redistribute the HIG corpus."
       },
       "load": "Read SKILL.md, then only relevant references; use framework-specific guidance. Existing bundle has 130 files; root alone is insufficient.",
       "dependencies": [
         "references/ as directed by SKILL.md"
       ],
       "runtime_test": "pending",
-      "supported_agents_documented": "Upstream documents Claude Code, Codex, Cursor, Antigravity, OpenCode, Windsurf and skills-capable hosts; installed copy untested."
+      "supported_agents_documented": "Upstream documents Claude Code, Codex, Cursor, Antigravity, OpenCode, Windsurf and skills-capable hosts; installed copy untested.",
+      "upstream_identity": {
+        "repository": "dickwu/apple-design-skill",
+        "relation": "Local adaptation of the upstream apple-design skill: 128 of 130 installed files are byte-identical at the same paths at upstream 0ee7d11f3dcd0225f56d6136799094b2d51f7a30 and at ab027f02f51572fcf494cbc182dd26b888a1d2bd; SKILL.md (name apple-design renamed apple-look, description rewritten; 92% similar) and README.md (97% similar) differ",
+        "verified": "2026-11-29"
+      },
+      "executables": "scripts/pull-hig.mjs (Node; fetches HIG pages from developer.apple.com). Review before any run; not run here."
     },
     {
       "id": "apple-motion",
@@ -103,16 +109,16 @@
         "root": ".claude/skills/graphify/"
       },
       "upstream": "https://github.com/Graphify-Labs/graphify",
-      "upstream_status": "Official upstream documented and pinned; local installed revision not matched",
+      "upstream_status": "Installed revision matched (B37, 29 Nov 2026): Python package graphifyy 0.9.121, installed by pip from a local clone of Graphify-Labs/graphify at commit 0f22ae762e3e3d0b689fc7ad2b8192740628413b (branch v8, v0.9.121 plus 5 commits, clean). The karios-site copy below is an older upstream snapshot (between v0.9.106 and v0.9.109) and is kept as historical evidence.",
       "license": {
-        "status": "unverified",
-        "note": "Current official upstream declares Apache-2.0 plus LICENSE-MIT and NOTICE. Local installed copy license/revision not established; verify before redistribution."
+        "status": "documented",
+        "note": "Installed package metadata and upstream at 0f22ae76 declare Apache-2.0 with LICENSE, LICENSE-MIT and NOTICE. The installed skill folders carry no license file; keep the upstream notices with any redistribution."
       },
       "load": "Read SKILL.md for exact command and dependency selection. Existing graph outputs are derived; verify freshness. Do not upload private content to external embedding services.",
       "dependencies": [
-        "Current upstream graphifyy: Python >=3.11.5,<3.15; uv or pipx; parsing dependencies and optional extras in pinned pyproject. Local installed version may differ."
+        "graphifyy 0.9.121 on Python 3.13 (requires >=3.11.5,<3.15); parsing dependencies and optional extras as in the pinned pyproject.toml"
       ],
-      "runtime_test": "pending",
+      "runtime_test": "CLI verified in Central Brain Phase 5 (deterministic local index builds and queries with 0.9.121); agent skill workflow (graph build from a skill trigger) not tested and not authorized by default",
       "upstream_review": {
         "repository": "Graphify-Labs/graphify",
         "commit": "02c27dc246cd7bc359d0f4acaf53a3fce595bc1e",
@@ -125,7 +131,22 @@
         ]
       },
       "supported_agents_documented": "Current upstream lists Claude Code, Codex, OpenCode, Antigravity, Cursor, Gemini CLI and more; local bundle not tested.",
-      "cautions": "Local index only by default; optional Graphify Cloud not authorized."
+      "cautions": "Local index only by default; optional Graphify Cloud not authorized.",
+      "installed": {
+        "package": "graphifyy",
+        "version": "0.9.121",
+        "python": "3.13 (package requires >=3.11.5,<3.15)",
+        "upstream_commit": "0f22ae762e3e3d0b689fc7ad2b8192740628413b",
+        "upstream_tag_base": "v0.9.121 (6f2359fe67983a653207b2b4f8377d1d59fc90e1)",
+        "skill_files": {
+          "claude-code": "SKILL.md equals upstream graphify/skill-windows.md; all 9 files match the commit",
+          "codex": "SKILL.md equals upstream graphify/skill-codex.md; all 9 files match the commit",
+          "opencode": "SKILL.md equals upstream graphify/skill-opencode.md; all 9 files match the commit"
+        },
+        "verified": "2026-11-29",
+        "method": "graphify --version, package metadata and direct_url, clone origin/HEAD/status, Git blob comparison of every installed skill file",
+        "owner_decision": "Central Brain D1 (27 Nov 2026) adopted this installation; reinstall, upgrade or reconfiguration needs a new owner decision"
+      }
     },
     {
       "id": "claude-mem",
@@ -200,10 +221,10 @@
       "category": "design",
       "status": "upstream-verified",
       "url": "https://github.com/dickwu/apple-design-skill",
-      "note": "Upstream verified; intended separate skill identity remains unconfirmed. Possible distinct Emil Kowalski apple-design: https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/apple-design (MIT repository; owner confirmation required).",
+      "note": "Identity resolved (B28, 29 Nov 2026): this entry is the upstream of the installed Apple Look, not a separate skill. Use the apple-look entry; never load both. Emil Kowalski's apple-design (emilkowalski/skills, the same repository as Apple Motion's upstream) is a different, uncatalogued and uninstalled guide.",
       "license": {
         "status": "restricted-review",
-        "note": "Restricted/unclear redistribution: README attributes reproduced guidelines to Apple Inc.; no blanket OSS grant established for the corpus."
+        "note": "MIT for the skill since 27 Nov 2026 (ab027f0); the reproduced Apple guideline text in references/hig/ is excluded and belongs to Apple Inc. No redistribution of that corpus."
       },
       "runtime_test": "pending",
       "upstream_review": {
@@ -225,7 +246,12 @@
       ],
       "supported_agents_documented": "Claude Code, Codex, Cursor, Antigravity, OpenCode, Windsurf and skills-capable hosts documented.",
       "install_reference": "npx skills add dickwu/apple-design-skill (reference only)",
-      "cautions": "This is verified upstream of installed Apple Look, not proof of a separate intended Apple Design entry. Another real project, Emil Kowalski's apple-design, is a distinct motion/design guide; owner must confirm intended identity. Avoid double-loading; do not mirror HIG corpus."
+      "cautions": "Same skill as Apple Look (upstream). Avoid double-loading; do not mirror the HIG corpus. Emil Kowalski's apple-design is unrelated to this entry.",
+      "identity": {
+        "same_skill_as": "apple-look",
+        "status": "resolved",
+        "verified": "2026-11-29"
+      }
     },
     {
       "id": "humanizer",

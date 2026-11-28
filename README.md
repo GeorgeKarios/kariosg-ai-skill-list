@@ -2,6 +2,8 @@
 
 Private reusable skill catalogue for the [Central Brain](https://github.com/GeorgeKarios/kariosg-obs-mem). Reference-first: skills remain in their authoritative repositories until a deliberate, rights-cleared migration. No third-party corpus copied or installed.
 
+Update 29 Nov 2026: the Apple Design identity is resolved (it is the upstream of the installed Apple Look, not a separate skill) and the installed Graphify revision is matched to upstream (0.9.121, `0f22ae76`); see [provenance](docs/PROVENANCE.md).
+
 ## Start here
 - [AGENTS.md](AGENTS.md) — retrieval and safety rules.
 - [registry.json](registry.json) — machine-readable catalogue.

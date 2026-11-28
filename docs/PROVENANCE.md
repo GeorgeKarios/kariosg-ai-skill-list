@@ -6,6 +6,7 @@ Audit date: 26 November 2026. Source repository GeorgeKarios/karios-site, commit
 - [Pinned skill](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md)
 - Source blob: 1c405d0e2d9145e14ad833f0c6b35c80a068de58
 - README attributes HIG text to Apple Inc.; no separate LICENSE in installed root observed. Do not copy HIG corpus or assume redistribution rights.
+- **Upstream identity (verified 29 Nov 2026):** a local adaptation of [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill/tree/ab027f02f51572fcf494cbc182dd26b888a1d2bd): 128 of 130 files are identical at `0ee7d11` and `ab027f0`; SKILL.md (renamed apple-design to apple-look, description rewritten) and README.md differ. Upstream added an MIT License (Peilin Wu) on 27 Nov 2026 in `ab027f0`; its README excludes the Apple guideline text in references/hig/. Executable: scripts/pull-hig.mjs (Node, fetches from developer.apple.com); review before any run.
 - Read SKILL.md, then only relevant references; use framework-specific guidance. Existing bundle has 130 files; root alone is insufficient.
 - Required resources: references/ as directed by SKILL.md.
 
@@ -27,6 +28,7 @@ Audit date: 26 November 2026. Source repository GeorgeKarios/karios-site, commit
 - [Pinned skill](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md)
 - Source blob: 32eb5e64eed8b2eb54dae8eb691c58bbfde9c153
 - No LICENSE in installed skill root observed; verify upstream and bundled dependencies.
+- **Installed revision (verified 29 Nov 2026):** package graphifyy 0.9.121, installed by pip from a local clone of [Graphify-Labs/graphify at `0f22ae76`](https://github.com/Graphify-Labs/graphify/tree/0f22ae762e3e3d0b689fc7ad2b8192740628413b) (branch v8, v0.9.121 plus 5 commits). Every installed skill file for Claude Code (Windows variant), Codex and OpenCode matches that commit. Upstream declares Apache-2.0 with LICENSE, LICENSE-MIT and NOTICE. The website copy above is an older upstream snapshot (between v0.9.106 and v0.9.109).
 - Read SKILL.md for exact command and dependency selection. Existing graph outputs are derived; verify freshness. Do not upload private content to external embedding services.
 - Required resources: runtime/dependencies specified by source; not installed or tested here.
 

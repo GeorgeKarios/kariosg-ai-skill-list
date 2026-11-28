@@ -5,10 +5,10 @@
 | design | Apple Look | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-look/SKILL.md) |
 | design | Apple Motion | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/apple-motion/SKILL.md) |
 | design | UX Audit | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/ux-audit/SKILL.md) |
-| codebase-maps | Graphify | source-verified | [Pinned local source](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md) |
+| codebase-maps | Graphify | source-verified; installed 0.9.121 matched upstream | [Installed revision `0f22ae76`](https://github.com/Graphify-Labs/graphify/tree/0f22ae762e3e3d0b689fc7ad2b8192740628413b) · [historical website copy](https://github.com/GeorgeKarios/karios-site/blob/04580e266a4053dc098e3d4384baa5c2fdd873be/.claude/skills/graphify/SKILL.md) |
 | codebase-maps | Claude Mem | upstream-verified | [Pinned documentation](https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/README.md) |
 | codebase-maps | Floorplan | upstream-verified | [Pinned documentation](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/README.md) |
-| design | Apple Design | upstream-verified | [Pinned documentation](https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md) |
+| design | Apple Design | upstream-verified; same skill as Apple Look (upstream) | [Pinned documentation](https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md) |
 | writing | Humanizer | upstream-verified | [Pinned documentation](https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/README.md) |
 | token-optimization | Ponytail | upstream-verified | [Pinned documentation](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/INSTALL.md) |
 | token-optimization | Headroom | upstream-verified | [Pinned documentation](https://github.com/headroomlabs-ai/headroom/blob/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31/README.md) |
@@ -19,7 +19,7 @@
 | agent-setup | Vercel Agent Desktop | upstream-verified | [Pinned documentation](https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/docs/install.md) |
 | writing | My Writing Style | owner-approved | [Pinned approved source](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/82c8a14b363e7729f75651befd2bf8d9131fc157/SKILL.md) |
 
-[Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one owner-approved writing skill (runtime pending). Apple Design is a possible duplicate of Apple Look; identity still requires confirmation. All runtime checks pending. No third-party installation.
+[Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one owner-approved writing skill (runtime pending). Apple Design (dickwu) is the upstream of the installed Apple Look, not a separate skill (resolved 29 Nov 2026). All runtime checks pending. No third-party installation.
 
 Phase 3.4: Claude Code partial writing runtime pass; three guided drafts owner-approved. Overall runtime pending. See registry runtime_evidence for tested revision and remaining cases.
 
