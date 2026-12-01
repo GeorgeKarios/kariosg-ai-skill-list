@@ -573,6 +573,140 @@
           "owner_corrected_approved": 1
         }
       }
+    },
+    {
+      "id": "obsidian-markdown",
+      "name": "Obsidian Markdown",
+      "category": "knowledge",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+        "root": "plugins/obsidian/skills/obsidian-markdown/"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Read SKILL.md on demand when authoring or editing Obsidian Flavored Markdown (wikilinks, embeds, callouts, properties).",
+      "dependencies": [],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro."
+    },
+    {
+      "id": "obsidian-bases",
+      "name": "Obsidian Bases",
+      "category": "knowledge",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
+        "root": "plugins/obsidian/skills/obsidian-bases/"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Read SKILL.md on demand when creating or editing .base views, filters, formulas, or summaries.",
+      "dependencies": [],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro."
+    },
+    {
+      "id": "json-canvas",
+      "name": "JSON Canvas",
+      "category": "knowledge",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/json-canvas/SKILL.md",
+        "root": "plugins/obsidian/skills/json-canvas/"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Read SKILL.md on demand when creating or editing .canvas visual knowledge maps.",
+      "dependencies": [],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro."
+    },
+    {
+      "id": "obsidian-cli",
+      "name": "Obsidian CLI",
+      "category": "knowledge",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
+        "root": "plugins/obsidian/skills/obsidian-cli/"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Read SKILL.md on demand for controlled Windows CLI pilot only (disposable non-sensitive notes). Preserve B1/B2; no unrestricted eval, developer commands, or production vault writes.",
+      "dependencies": [
+        "Obsidian Desktop v1.12.0+ with CLI enabled on Windows"
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Local Windows agents only (Claude Code, Codex, Antigravity, OpenCode)."
+    },
+    {
+      "id": "defuddle",
+      "name": "Defuddle (Optional Future)",
+      "category": "knowledge",
+      "status": "draft",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/defuddle/SKILL.md",
+        "root": "plugins/obsidian/skills/defuddle/"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Optional future capability for clean web-to-Markdown extraction; not installed.",
+      "dependencies": [
+        "defuddle CLI"
+      ],
+      "runtime_test": "not-started"
+    },
+    {
+      "id": "knap",
+      "name": "Knap (Optional Future)",
+      "category": "knowledge",
+      "status": "draft",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/knap/SKILL.md",
+        "root": "plugins/obsidian/skills/knap/"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Optional future capability; not installed.",
+      "dependencies": [],
+      "runtime_test": "not-started"
     }
   ]
 }
