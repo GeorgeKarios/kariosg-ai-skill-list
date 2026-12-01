@@ -33,3 +33,5 @@ Phase 3.4: Claude Code partial writing runtime pass; three guided drafts owner-a
 Phase 3.3: Codex partial writing runtime; all three completed examples approved (two unchanged, one after qualifier correction); two guided cases blocked. Overall runtime pending. See registry runtime_evidence.
 
 Q02 (1 Dec 2026): seven entries from `obsidianmd/obsidian-skills` pinned at `9c9560a870fd490b0e1a847f2c8401a50e2d931d` (MIT): four upstream-verified (Markdown, Bases, JSON Canvas, CLI) and three draft (Defuddle, Knap, Headless; the last needs a paid subscription). Nothing installed; runtime tests pending. CLI use is limited to the controlled pilot recorded in the registry `approved_scope`.
+
+Q02 pilot (1 Dec 2026): partial runtime evidence is recorded in the registry `runtime_evidence` of the four Obsidian skills (disposable vault, Claude Code only). Markdown, Bases and CLI reads and writes behaved as specified; the CLI rename test did not pass (link-update dialog); visual rendering, iPhone and other agents are unverified. Entries remain references, not installed or approved capabilities.

@@ -594,7 +594,7 @@
       },
       "load": "Read SKILL.md on demand when authoring or editing Obsidian Flavored Markdown (wikilinks, embeds, callouts, properties).",
       "dependencies": [],
-      "runtime_test": "pending",
+      "runtime_test": "partial: file-level and pilot CLI evidence recorded; not an installed or approved runtime capability",
       "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
       "upstream_review": {
         "repository": "obsidianmd/obsidian-skills",
@@ -608,6 +608,12 @@
           "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
         ],
         "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      },
+      "runtime_evidence": {
+        "date": "2026-12-01",
+        "scope": "synthetic disposable vault C:/Users/gakka/central-brain-tests/obsidian-pilot/ (outside every repository), Claude Code only",
+        "summary": "Pilot 2026-12-01 on a synthetic vault. Structural PASS: M1, M1b, M2 (pinned skill followed by Claude Code, pinned file read on demand). Runtime PASS via Obsidian CLI: Obsidian parsed the properties (title, type, status, due, tags, aliases), resolved the wikilinks, alias-text link, heading and block links and embed; `unresolved` reported exactly the intended bare alias [[M1]]; `aliases` listed M1. NOT verified: visual rendering of callouts and embeds (owner visual check pending), iPhone, M3 sync round trip (deferred by owner), agents other than Claude Code (OpenCode read-only fixture review only).",
+        "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md"
       }
     },
     {
@@ -630,7 +636,7 @@
       },
       "load": "Read SKILL.md on demand when creating or editing .base views, filters, formulas, or summaries.",
       "dependencies": [],
-      "runtime_test": "pending",
+      "runtime_test": "partial: file-level and pilot CLI evidence recorded; not an installed or approved runtime capability",
       "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
       "upstream_review": {
         "repository": "obsidianmd/obsidian-skills",
@@ -644,6 +650,12 @@
           "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
         ],
         "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      },
+      "runtime_evidence": {
+        "date": "2026-12-01",
+        "scope": "synthetic disposable vault C:/Users/gakka/central-brain-tests/obsidian-pilot/ (outside every repository), Claude Code only",
+        "summary": "Pilot 2026-12-01. Structural PASS: B1, B2 (null guard added after OpenCode review, undocumented values.max() replaced by built-in Max). Runtime PASS via Obsidian CLI `base:query`: rows Alpha, Beta and the no-due-date Epsilon fixture, Days-to-due 9 and 19 with the empty value null-safe, templates and instructions excluded, sort order as specified. NOT verified: the visual table and the Max summary row (owner visual check pending), `base:views` (works only on the active file, not allowed in the pilot), iPhone (B3 deferred).",
+        "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md"
       }
     },
     {
@@ -666,7 +678,7 @@
       },
       "load": "Read SKILL.md on demand when creating or editing .canvas visual knowledge maps.",
       "dependencies": [],
-      "runtime_test": "pending",
+      "runtime_test": "partial: file-level and pilot CLI evidence recorded; not an installed or approved runtime capability",
       "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
       "upstream_review": {
         "repository": "obsidianmd/obsidian-skills",
@@ -680,6 +692,12 @@
           "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
         ],
         "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      },
+      "runtime_evidence": {
+        "date": "2026-12-01",
+        "scope": "synthetic disposable vault C:/Users/gakka/central-brain-tests/obsidian-pilot/ (outside every repository), Claude Code only",
+        "summary": "Pilot 2026-12-01. Structural PASS: C1, C2 (valid JSON Canvas, unique ids, edge references, single-node edit). Runtime: Obsidian lists the .canvas file and counts its file node as a backlink of the linked note. NOT verified: opening and visual rendering of the canvas (owner visual check pending), iPhone.",
+        "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md"
       }
     },
     {
@@ -704,7 +722,7 @@
       "dependencies": [
         "Obsidian desktop app installed, running and with the CLI turned on (https://help.obsidian.md/cli); a minimum app version is not stated in the pinned source"
       ],
-      "runtime_test": "pending",
+      "runtime_test": "partial: file-level and pilot CLI evidence recorded; not an installed or approved runtime capability",
       "supported_agents_documented": "Upstream: a host that can run local commands on the machine running Obsidian (documented examples: Claude Code, Codex, Cursor); not usable in cloud agents.",
       "upstream_review": {
         "repository": "obsidianmd/obsidian-skills",
@@ -719,7 +737,13 @@
         ],
         "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
       },
-      "approved_scope": "Controlled pilot only: disposable notes in a non-production test vault, listed commands only. Not for OpenCode (B1 read-only), not for Antigravity writes (B2 Git-only scope), no `eval` or developer commands, no production vault. Any enabling of the CLI needs owner approval."
+      "approved_scope": "Controlled pilot only: disposable notes in a non-production test vault, listed commands only. Not for OpenCode (B1 read-only), not for Antigravity writes (B2 Git-only scope), no `eval` or developer commands, no production vault. Any enabling of the CLI needs owner approval. Pilot ran once on 1 Dec 2026 with the CLI temporarily enabled by the owner; re-enabling needs a new owner decision.",
+      "runtime_evidence": {
+        "date": "2026-12-01",
+        "scope": "synthetic disposable vault C:/Users/gakka/central-brain-tests/obsidian-pilot/ (outside every repository), Claude Code only",
+        "summary": "Pilot 2026-12-01 through a fail-closed wrapper (always vault=obsidian-pilot first, pilot cwd, preflight on `vaults verbose`, allow-list, explicit file= or path=, no open/overwrite/permanent, no eval/dev/plugin/theme/sync/publish/delete). Wrapper tests W1-W10 PASS offline. Live: CLI1 help PASS; CLI2 create, append, read, search PASS and matched the file on disk; CLI3 rename NOT PASSED: the rename timed out at 30 s waiting on Obsidian's link-update dialog (setting off), the file was renamed but links were not updated, left unresolved; CLI4 forbidden commands refused PASS. Production vault: all 225 note and config files unchanged except three `.obsidian` app-state files (bookmarks, graph, sync-plugin state) rewritten in the same second by the running app, none addressed by any call. Both vaults appear in `vaults verbose`, so a bare call is not safe; every call must carry vault=. CLI must be turned off again after the pilot.",
+        "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md"
+      }
     },
     {
       "id": "defuddle",
