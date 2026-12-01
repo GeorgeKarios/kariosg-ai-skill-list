@@ -18,9 +18,18 @@
 | agent-setup | Task Observer | upstream-verified | [Pinned documentation](https://github.com/rebelytics/one-skill-to-rule-them-all/blob/49d3c488af6311963e18e1a4fd9c309ff3c61b80/README.md) |
 | agent-setup | Vercel Agent Desktop | upstream-verified | [Pinned documentation](https://github.com/vercel-labs/agent-desktop/blob/ce2ddf07226346818de2a1c6bae9869cfad142df/docs/install.md) |
 | writing | My Writing Style | owner-approved | [Pinned approved source](https://github.com/GeorgeKarios/karios-writting-style-skill/blob/82c8a14b363e7729f75651befd2bf8d9131fc157/SKILL.md) |
+| knowledge | Obsidian Markdown | upstream-verified | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md) |
+| knowledge | Obsidian Bases | upstream-verified | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-bases/SKILL.md) |
+| knowledge | JSON Canvas | upstream-verified | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/json-canvas/SKILL.md) |
+| knowledge | Obsidian CLI (pilot scope only) | upstream-verified | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-cli/SKILL.md) |
+| knowledge | Defuddle (optional future) | draft | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/defuddle/SKILL.md) |
+| knowledge | Knap (optional future) | draft | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/knap/SKILL.md) |
+| knowledge | Obsidian Headless (optional future; paid Sync) | draft | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-headless/SKILL.md) |
 
 [Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one owner-approved writing skill (runtime pending). Apple Design (dickwu) is the upstream of the installed Apple Look, not a separate skill (resolved 29 Nov 2026). All runtime checks pending. No third-party installation.
 
 Phase 3.4: Claude Code partial writing runtime pass; three guided drafts owner-approved. Overall runtime pending. See registry runtime_evidence for tested revision and remaining cases.
 
 Phase 3.3: Codex partial writing runtime; all three completed examples approved (two unchanged, one after qualifier correction); two guided cases blocked. Overall runtime pending. See registry runtime_evidence.
+
+Q02 (1 Dec 2026): seven entries from `obsidianmd/obsidian-skills` pinned at `9c9560a870fd490b0e1a847f2c8401a50e2d931d` (MIT): four upstream-verified (Markdown, Bases, JSON Canvas, CLI) and three draft (Defuddle, Knap, Headless; the last needs a paid subscription). Nothing installed; runtime tests pending. CLI use is limited to the controlled pilot recorded in the registry `approved_scope`.

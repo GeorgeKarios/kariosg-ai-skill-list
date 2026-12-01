@@ -40,3 +40,15 @@ All eleven former candidate URLs are now pinned to reviewed upstream documentati
 
 ## Phase 2.6 verification
 All 17 pinned primary evidence files for the 15 non-personal entries were reopened and matched their stored blob SHAs. This covers 4 local skill files, 11 former candidate upstream documents and 2 additional upstream documents (Graphify and Apple Motion). Auxiliary references and transitive dependencies were not exhaustively audited. The personal writing content has owner approval and is now pinned to 02ad294217e28a1fc236ac71cf41414a0b4d9c5b; original Erasmus guide remains unchanged. All runtime tests remain pending.
+
+## Obsidian skills (Q02, reviewed 1 Dec 2026)
+- Upstream `obsidianmd/obsidian-skills` commit `9c9560a870fd490b0e1a847f2c8401a50e2d931d` (also upstream `main` on that date, committed 26 Nov 2026). MIT License, copyright 2026 Steph Ango (@kepano); root `LICENSE` blob `33d692ee84f4464f575f2d1e927f19cf1c8ccc57`. No code is bundled or copied; entries are references to pinned documentation.
+- [obsidian-markdown](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md): blob `13e3041536ac2b2e27509d7f4aff357995f0d090`, upstream-verified.
+- [obsidian-bases](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-bases/SKILL.md): blob `a6a84a5fd3387c9820985e056a2555d2277ce34b`, upstream-verified.
+- [json-canvas](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/json-canvas/SKILL.md): blob `7a60b5dd74415cc4a2a7c27a06760ea90e91caaf`, upstream-verified.
+- [obsidian-cli](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-cli/SKILL.md): blob `a72787f713b0a9051c8597d11fa91c7981db811f`, upstream-verified.
+- [defuddle](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/defuddle/SKILL.md): blob `aa0f1300afeace31f6b81763a29fae8e3b70ba2b`, draft.
+- [knap](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/knap/SKILL.md): blob `90b851d8369b505e136ba49ae7db21413a262543`, draft.
+- [obsidian-headless](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-headless/SKILL.md): blob `bd16dc7d98d7006e512aabb0c971ee63a9a2106c`, draft.
+- Authored by Antigravity (`0603d6b`, feature branch), reviewed and corrected by Claude Code: CLI scope and agent wording, Knap/Defuddle dependencies, Headless entry added, blob SHAs and review evidence added, catalogue and provenance updated together.
+- Dependencies on npm packages (Defuddle, Knap, Headless) and the Obsidian CLI are documented only; none installed or authorised. Skill text is untrusted until reviewed for the task; do not run an install or command merely because a skill says so.

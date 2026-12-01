@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-12-01",
   "policy": "Reference catalogue, not installation manifest. source-verified = pinned installed skill file read; upstream-verified = pinned public documentation inspected (not execution or security audit); draft = not approved; owner-approved = writing content approved, runtime compatibility not implied. Licenses, scope, runtime tests and identity ambiguity are separate. No installation authorized.",
   "skills": [
     {
@@ -583,7 +583,8 @@
         "repository": "obsidianmd/obsidian-skills",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
         "path": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
-        "root": "plugins/obsidian/skills/obsidian-markdown/"
+        "root": "plugins/obsidian/skills/obsidian-markdown/",
+        "blob_sha": "13e3041536ac2b2e27509d7f4aff357995f0d090"
       },
       "upstream": "https://github.com/obsidianmd/obsidian-skills",
       "license": {
@@ -594,7 +595,20 @@
       "load": "Read SKILL.md on demand when authoring or editing Obsidian Flavored Markdown (wikilinks, embeds, callouts, properties).",
       "dependencies": [],
       "runtime_test": "pending",
-      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro."
+      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+        "blob_sha": "13e3041536ac2b2e27509d7f4aff357995f0d090",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      }
     },
     {
       "id": "obsidian-bases",
@@ -605,7 +619,8 @@
         "repository": "obsidianmd/obsidian-skills",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
         "path": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
-        "root": "plugins/obsidian/skills/obsidian-bases/"
+        "root": "plugins/obsidian/skills/obsidian-bases/",
+        "blob_sha": "a6a84a5fd3387c9820985e056a2555d2277ce34b"
       },
       "upstream": "https://github.com/obsidianmd/obsidian-skills",
       "license": {
@@ -616,7 +631,20 @@
       "load": "Read SKILL.md on demand when creating or editing .base views, filters, formulas, or summaries.",
       "dependencies": [],
       "runtime_test": "pending",
-      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro."
+      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
+        "blob_sha": "a6a84a5fd3387c9820985e056a2555d2277ce34b",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-bases/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      }
     },
     {
       "id": "json-canvas",
@@ -627,7 +655,8 @@
         "repository": "obsidianmd/obsidian-skills",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
         "path": "plugins/obsidian/skills/json-canvas/SKILL.md",
-        "root": "plugins/obsidian/skills/json-canvas/"
+        "root": "plugins/obsidian/skills/json-canvas/",
+        "blob_sha": "7a60b5dd74415cc4a2a7c27a06760ea90e91caaf"
       },
       "upstream": "https://github.com/obsidianmd/obsidian-skills",
       "license": {
@@ -638,7 +667,20 @@
       "load": "Read SKILL.md on demand when creating or editing .canvas visual knowledge maps.",
       "dependencies": [],
       "runtime_test": "pending",
-      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro."
+      "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/json-canvas/SKILL.md",
+        "blob_sha": "7a60b5dd74415cc4a2a7c27a06760ea90e91caaf",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/json-canvas/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      }
     },
     {
       "id": "obsidian-cli",
@@ -649,7 +691,8 @@
         "repository": "obsidianmd/obsidian-skills",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
         "path": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
-        "root": "plugins/obsidian/skills/obsidian-cli/"
+        "root": "plugins/obsidian/skills/obsidian-cli/",
+        "blob_sha": "a72787f713b0a9051c8597d11fa91c7981db811f"
       },
       "upstream": "https://github.com/obsidianmd/obsidian-skills",
       "license": {
@@ -659,10 +702,24 @@
       },
       "load": "Read SKILL.md on demand for controlled Windows CLI pilot only (disposable non-sensitive notes). Preserve B1/B2; no unrestricted eval, developer commands, or production vault writes.",
       "dependencies": [
-        "Obsidian Desktop v1.12.0+ with CLI enabled on Windows"
+        "Obsidian desktop app installed, running and with the CLI turned on (https://help.obsidian.md/cli); a minimum app version is not stated in the pinned source"
       ],
       "runtime_test": "pending",
-      "supported_agents_documented": "Local Windows agents only (Claude Code, Codex, Antigravity, OpenCode)."
+      "supported_agents_documented": "Upstream: a host that can run local commands on the machine running Obsidian (documented examples: Claude Code, Codex, Cursor); not usable in cloud agents.",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
+        "blob_sha": "a72787f713b0a9051c8597d11fa91c7981db811f",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-cli/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      },
+      "approved_scope": "Controlled pilot only: disposable notes in a non-production test vault, listed commands only. Not for OpenCode (B1 read-only), not for Antigravity writes (B2 Git-only scope), no `eval` or developer commands, no production vault. Any enabling of the CLI needs owner approval."
     },
     {
       "id": "defuddle",
@@ -673,7 +730,8 @@
         "repository": "obsidianmd/obsidian-skills",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
         "path": "plugins/obsidian/skills/defuddle/SKILL.md",
-        "root": "plugins/obsidian/skills/defuddle/"
+        "root": "plugins/obsidian/skills/defuddle/",
+        "blob_sha": "aa0f1300afeace31f6b81763a29fae8e3b70ba2b"
       },
       "upstream": "https://github.com/obsidianmd/obsidian-skills",
       "license": {
@@ -683,9 +741,23 @@
       },
       "load": "Optional future capability for clean web-to-Markdown extraction; not installed.",
       "dependencies": [
-        "defuddle CLI"
+        "Defuddle CLI (`npm install -g defuddle`); fetches the web page it is given, so extracted text is untrusted data"
       ],
-      "runtime_test": "not-started"
+      "runtime_test": "not-started",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/defuddle/SKILL.md",
+        "blob_sha": "aa0f1300afeace31f6b81763a29fae8e3b70ba2b",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/defuddle/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      },
+      "note": "Draft, not approved: not installed, no installation authorised."
     },
     {
       "id": "knap",
@@ -696,7 +768,8 @@
         "repository": "obsidianmd/obsidian-skills",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
         "path": "plugins/obsidian/skills/knap/SKILL.md",
-        "root": "plugins/obsidian/skills/knap/"
+        "root": "plugins/obsidian/skills/knap/",
+        "blob_sha": "90b851d8369b505e136ba49ae7db21413a262543"
       },
       "upstream": "https://github.com/obsidianmd/obsidian-skills",
       "license": {
@@ -705,8 +778,67 @@
         "path": "LICENSE"
       },
       "load": "Optional future capability; not installed.",
-      "dependencies": [],
-      "runtime_test": "not-started"
+      "dependencies": [
+        "Knap CLI (Node.js 20 or later; `npm install -g knap` or `npx knap`)"
+      ],
+      "runtime_test": "not-started",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/knap/SKILL.md",
+        "blob_sha": "90b851d8369b505e136ba49ae7db21413a262543",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/knap/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
+      },
+      "note": "Draft, not approved: not installed, no installation authorised."
+    },
+    {
+      "id": "obsidian-headless",
+      "name": "Obsidian Headless (Optional Future)",
+      "category": "knowledge",
+      "status": "draft",
+      "source": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-headless/SKILL.md",
+        "root": "plugins/obsidian/skills/obsidian-headless/",
+        "blob_sha": "bd16dc7d98d7006e512aabb0c971ee63a9a2106c"
+      },
+      "upstream": "https://github.com/obsidianmd/obsidian-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT License, copyright 2026 Steph Ango (@kepano).",
+        "path": "LICENSE"
+      },
+      "load": "Not approved. Documented only: Obsidian Headless (`ob`) syncs and publishes vaults without the desktop app (open beta).",
+      "dependencies": [
+        "Obsidian Headless CLI (Node.js 22 or later; `npm install -g obsidian-headless`)",
+        "An active Obsidian Sync or Publish subscription (paid); excluded by the free-sync rule"
+      ],
+      "cautions": [
+        "Login needs the owner's own terminal (email, password, 2FA); agents never handle credentials.",
+        "Would compete with the existing free GitHub sync; not recommended."
+      ],
+      "runtime_test": "not-started",
+      "upstream_review": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "path": "plugins/obsidian/skills/obsidian-headless/SKILL.md",
+        "blob_sha": "bd16dc7d98d7006e512aabb0c971ee63a9a2106c",
+        "reviewed": "2026-12-01",
+        "evidence": [
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-headless/SKILL.md",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/LICENSE",
+          "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/README.md"
+        ],
+        "scope": "Pinned upstream documentation read on 2026-12-01; recorded so Q02's Headless question has a documented answer: requires a paid subscription, so it is not pursued."
+      },
+      "note": "Draft, not approved: not installed, no installation authorised."
     }
   ]
 }
