@@ -9,6 +9,7 @@
 | codebase-maps | Claude Mem | upstream-verified | [Pinned documentation](https://github.com/thedotmack/claude-mem/blob/9b3b78dfa53f80e7c9c447b9269ceda255ee99d9/README.md) |
 | codebase-maps | Floorplan | upstream-verified | [Pinned documentation](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/README.md) |
 | design | Apple Design | upstream-verified; same skill as Apple Look (upstream) | [Pinned documentation](https://github.com/dickwu/apple-design-skill/blob/0ee7d11f3dcd0225f56d6136799094b2d51f7a30/README.md) |
+| design | Frontend Design (Anthropic) | upstream-verified | [Pinned documentation](https://github.com/anthropics/claude-plugins-official/blob/9555ab2ea7f859f614e6302923fc9a4b559c3f99/plugins/frontend-design/skills/frontend-design/SKILL.md) |
 | writing | Humanizer | upstream-verified | [Pinned documentation](https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/README.md) |
 | token-optimization | Ponytail | upstream-verified | [Pinned documentation](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/INSTALL.md) |
 | token-optimization | Headroom | upstream-verified | [Pinned documentation](https://github.com/headroomlabs-ai/headroom/blob/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31/README.md) |
@@ -25,8 +26,15 @@
 | knowledge | Defuddle (optional future) | draft | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/defuddle/SKILL.md) |
 | knowledge | Knap (optional future) | draft | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/knap/SKILL.md) |
 | knowledge | Obsidian Headless (optional future; paid Sync) | draft | [Pinned documentation](https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-headless/SKILL.md) |
+| maps | MapLibre Agent Skills | upstream-verified | [Pinned documentation](https://github.com/maplibre/maplibre-agent-skills/blob/22b834814a2758e8b488df0109d51d6f425a700f/README.md) |
+| rust | Rust Skills (Actionbook) | upstream-verified | [Pinned documentation](https://github.com/actionbook/rust-skills/blob/5c40d3ad785193231b7d0dbfb8e1eb447e5edd94/README.md) |
+| testing-web-quality | Webapp Testing (Anthropic) | upstream-verified | [Pinned documentation](https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing/SKILL.md) |
+| testing-web-quality | Web Quality Skills (Addy Osmani) | upstream-verified | [Pinned documentation](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/README.md) |
+| security | Trail of Bits Skills | upstream-verified | [Pinned documentation](https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/README.md) |
 
 [Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one owner-approved writing skill (runtime pending). Apple Design (dickwu) is the upstream of the installed Apple Look, not a separate skill (resolved 29 Nov 2026). All runtime checks pending. No third-party installation.
+
+2 Dec 2026 (owner request): six upstream-verified entries added (maps, rust, design, testing-web-quality, security); registry now holds 29 entries. Earlier totals above are historical. Not installed; runtime pending.
 
 Phase 3.4: Claude Code partial writing runtime pass; three guided drafts owner-approved. Overall runtime pending. See registry runtime_evidence for tested revision and remaining cases.
 

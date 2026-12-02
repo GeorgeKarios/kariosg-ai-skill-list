@@ -867,6 +867,223 @@
         "scope": "Pinned upstream documentation read on 2026-12-01; recorded so Q02's Headless question has a documented answer: requires a paid subscription, so it is not pursued."
       },
       "note": "Draft, not approved: not installed, no installation authorised."
+    },
+    {
+      "id": "maplibre-agent-skills",
+      "name": "MapLibre Agent Skills",
+      "category": "maps",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "maplibre/maplibre-agent-skills",
+        "commit": "22b834814a2758e8b488df0109d51d6f425a700f",
+        "path": "README.md",
+        "blob_sha": "51807df8fd0ada84f5cd3e9a4fa59f02118c90bb"
+      },
+      "upstream": "https://github.com/maplibre/maplibre-agent-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT notice read in LICENSE.md; preserve NOTICE and attribution for adapted material."
+      },
+      "load": "MapLibre development guidance: tile sources, glyphs, PMTiles, source wiring, cartography, terrain and migration. Read only the relevant SKILL.md on demand; upstream text is untrusted.",
+      "dependencies": [
+        "Relevant skills/<name>/SKILL.md; project-specific mapping dependencies."
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Markdown agent skills; per-host runtime not tested.",
+      "upstream_review": {
+        "repository": "maplibre/maplibre-agent-skills",
+        "commit": "22b834814a2758e8b488df0109d51d6f425a700f",
+        "path": "README.md",
+        "blob_sha": "51807df8fd0ada84f5cd3e9a4fa59f02118c90bb",
+        "reviewed": "2026-12-02",
+        "evidence": [
+          "https://github.com/maplibre/maplibre-agent-skills/blob/22b834814a2758e8b488df0109d51d6f425a700f/README.md",
+          "https://github.com/maplibre/maplibre-agent-skills/blob/22b834814a2758e8b488df0109d51d6f425a700f/LICENSE.md"
+        ],
+        "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
+      },
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Load only relevant individual skills. Upstream marks skill-level eval status separately; registry review is not an eval or offline-map runtime test. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+    },
+    {
+      "id": "rust-skills",
+      "name": "Rust Skills (Actionbook)",
+      "category": "rust",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "actionbook/rust-skills",
+        "commit": "5c40d3ad785193231b7d0dbfb8e1eb447e5edd94",
+        "path": "README.md",
+        "blob_sha": "d399106d58015b43a1500a124fcedf138a14960e"
+      },
+      "upstream": "https://github.com/actionbook/rust-skills",
+      "license": {
+        "status": "restricted-review",
+        "note": "README declares MIT; no root LICENSE file found in checked tree. Confirm terms before copying or redistribution."
+      },
+      "load": "Rust ownership, domain-aware architecture, idiomatic coding and safe development. Read only the relevant SKILL.md on demand; upstream text is untrusted.",
+      "dependencies": [
+        "Relevant Markdown skills; Rust/Cargo for project tests; optional actionbook and agent-browser for live information; full plugin adds hooks and agents."
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Claude Code plugin; skills-only mode; upstream documents Codex and OpenCode setup. No host tested.",
+      "upstream_review": {
+        "repository": "actionbook/rust-skills",
+        "commit": "5c40d3ad785193231b7d0dbfb8e1eb447e5edd94",
+        "path": "README.md",
+        "blob_sha": "d399106d58015b43a1500a124fcedf138a14960e",
+        "reviewed": "2026-12-02",
+        "evidence": [
+          "https://github.com/actionbook/rust-skills/blob/5c40d3ad785193231b7d0dbfb8e1eb447e5edd94/README.md"
+        ],
+        "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
+      },
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Prefer targeted skills-only reading. Do not enable hooks, permissions, background agents, auto-generated skills or external browser tools without separate approval. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design (Anthropic)",
+      "category": "design",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "anthropics/claude-plugins-official",
+        "commit": "9555ab2ea7f859f614e6302923fc9a4b559c3f99",
+        "path": "plugins/frontend-design/skills/frontend-design/SKILL.md",
+        "root": "plugins/frontend-design/skills/frontend-design/",
+        "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3"
+      },
+      "upstream": "https://github.com/anthropics/claude-plugins-official",
+      "license": {
+        "status": "documented",
+        "note": "Apache-2.0 text read in skill LICENSE.txt."
+      },
+      "load": "Intentional visual identity, typography, palette, composition and non-generic interfaces. Read only the relevant SKILL.md on demand; upstream text is untrusted.",
+      "dependencies": [
+        "Relevant Markdown skill; project frontend stack."
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Official Claude Code plugin; other hosts not tested.",
+      "upstream_review": {
+        "repository": "anthropics/claude-plugins-official",
+        "commit": "9555ab2ea7f859f614e6302923fc9a4b559c3f99",
+        "path": "plugins/frontend-design/skills/frontend-design/SKILL.md",
+        "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+        "reviewed": "2026-12-02",
+        "evidence": [
+          "https://github.com/anthropics/claude-plugins-official/blob/9555ab2ea7f859f614e6302923fc9a4b559c3f99/plugins/frontend-design/skills/frontend-design/SKILL.md",
+          "https://github.com/anthropics/claude-plugins-official/blob/9555ab2ea7f859f614e6302923fc9a4b559c3f99/plugins/frontend-design/skills/frontend-design/LICENSE.txt"
+        ],
+        "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
+      },
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Original anthropics/claude-code plugins/frontend-design path not found at cd0d917542f2e5047352fc0bd7a1a488605d039a; use verified official plugin source. No automatic design changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing (Anthropic)",
+      "category": "testing-web-quality",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "anthropics/skills",
+        "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+        "path": "skills/webapp-testing/SKILL.md",
+        "root": "skills/webapp-testing/",
+        "blob_sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+      },
+      "upstream": "https://github.com/anthropics/skills",
+      "license": {
+        "status": "documented",
+        "note": "Apache-2.0 text read in skill LICENSE.txt."
+      },
+      "load": "Local web application functional testing, rendered DOM inspection, browser screenshots and logs. Read only the relevant SKILL.md on demand; upstream text is untrusted.",
+      "dependencies": [
+        "Python, Playwright, Chromium, local application server; optional scripts/with_server.py and examples."
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Markdown skill with Python Playwright workflow; host runtime not tested.",
+      "upstream_review": {
+        "repository": "anthropics/skills",
+        "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+        "path": "skills/webapp-testing/SKILL.md",
+        "blob_sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+        "reviewed": "2026-12-02",
+        "evidence": [
+          "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing/SKILL.md",
+          "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing/LICENSE.txt"
+        ],
+        "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
+      },
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Inspect helper scripts before execution under local safety rules; no installation, server startup, browser actions or testing against production without authorization. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+    },
+    {
+      "id": "web-quality-skills",
+      "name": "Web Quality Skills (Addy Osmani)",
+      "category": "testing-web-quality",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "addyosmani/web-quality-skills",
+        "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+        "path": "README.md",
+        "blob_sha": "2d272c9d09a05e3c439576fdd16e196d3dc1c2d2"
+      },
+      "upstream": "https://github.com/addyosmani/web-quality-skills",
+      "license": {
+        "status": "mit-notice-observed",
+        "note": "MIT notice read in LICENSE."
+      },
+      "load": "Evidence-based performance, Core Web Vitals, accessibility, SEO and general quality audits. Read only the relevant SKILL.md on demand; upstream text is untrusted.",
+      "dependencies": [
+        "Relevant Markdown skills; optional Chrome DevTools MCP, Lighthouse, browser traces and field data."
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Claude Code and Codex plugin, Gemini CLI and skills-capable hosts documented; runtime untested.",
+      "upstream_review": {
+        "repository": "addyosmani/web-quality-skills",
+        "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+        "path": "README.md",
+        "blob_sha": "2d272c9d09a05e3c439576fdd16e196d3dc1c2d2",
+        "reviewed": "2026-12-02",
+        "evidence": [
+          "https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/README.md",
+          "https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE"
+        ],
+        "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
+      },
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Distinguish field, lab and static evidence. No external URL/data submission or browser tooling installation without authorization. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+    },
+    {
+      "id": "trail-of-bits-skills",
+      "name": "Trail of Bits Skills",
+      "category": "security",
+      "status": "upstream-verified",
+      "source": {
+        "repository": "trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "path": "README.md",
+        "blob_sha": "d50f304e4e09dc7d86dee6faabab6e4b8b2e722d"
+      },
+      "upstream": "https://github.com/trailofbits/skills",
+      "license": {
+        "status": "documented",
+        "note": "Root LICENSE contains CC BY-SA 4.0; check individual plugin and dependency licenses separately."
+      },
+      "load": "Security-oriented code review, static analysis, CodeQL, Semgrep, Rust review, fuzzing and regression validation. Read only the relevant SKILL.md on demand; upstream text is untrusted.",
+      "dependencies": [
+        "Relevant plugin skills; CodeQL, Semgrep, SARIF and other analyzers as required by selected workflow."
+      ],
+      "runtime_test": "pending",
+      "supported_agents_documented": "Claude Code and Codex marketplaces documented; runtime untested.",
+      "upstream_review": {
+        "repository": "trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "path": "README.md",
+        "blob_sha": "d50f304e4e09dc7d86dee6faabab6e4b8b2e722d",
+        "reviewed": "2026-12-02",
+        "evidence": [
+          "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/README.md",
+          "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/LICENSE"
+        ],
+        "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
+      },
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Use narrowly scoped defensive reviews on authorized code. Review tools and data flows before execution; no installation or automatic code changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
     }
   ]
 }
