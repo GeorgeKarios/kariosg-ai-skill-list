@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed": "2026-12-03",
-  "policy": "Reference catalogue, not installation manifest. source-verified = pinned installed skill file read; upstream-verified = pinned public documentation inspected (not execution or security audit); draft = not approved; owner-approved = writing content approved, runtime compatibility not implied. Licenses, scope, runtime tests and identity ambiguity are separate. No installation authorized.",
+  "policy": "Reference catalogue with verified local skill-file installation inventory (3 Dec 2026). Source verification, file installation, agent discovery and runtime execution are distinct. No optional hooks, proxies, observers, paid services or telemetry were enabled.",
   "skills": [
     {
       "id": "apple-look",
@@ -31,7 +31,21 @@
         "relation": "Local adaptation of the upstream apple-design skill: 128 of 130 installed files are byte-identical at the same paths at upstream 0ee7d11f3dcd0225f56d6136799094b2d51f7a30 and at ab027f02f51572fcf494cbc182dd26b888a1d2bd; SKILL.md (name apple-design renamed apple-look, description rewritten; 92% similar) and README.md (97% similar) differ",
         "verified": "2026-11-29"
       },
-      "executables": "scripts/pull-hig.mjs (Node; fetches HIG pages from developer.apple.com). Review before any run; not run here."
+      "executables": "scripts/pull-hig.mjs (Node; fetches HIG pages from developer.apple.com). Review before any run; not run here.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "project-only",
+        "installed_revision": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "location": "GeorgeKarios/karios-site/.claude/skills/apple-look (project only)",
+        "compatible_agents": [
+          "Claude Code",
+          "OpenCode in that project",
+          "T3 Code via Claude provider"
+        ],
+        "discovery": "project files verified; global discovery not tested",
+        "runtime_test": "not run for this installation",
+        "limitation": "Existing project-only Apple Look retains its 130-file HIG bundle; global copying conflicts with the Central Brain restriction on copying Apple HIG text."
+      }
     },
     {
       "id": "apple-motion",
@@ -68,7 +82,28 @@
           "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE"
         ]
       },
-      "supported_agents_documented": "Local Markdown bundle; public author repository uses skills CLI; exact runtime support for bundled version untested."
+      "supported_agents_documented": "Local Markdown bundle; public author repository uses skills CLI; exact runtime support for bundled version untested.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "ux-audit",
@@ -94,7 +129,28 @@
         "agents/ and references/ as directed"
       ],
       "runtime_test": "pending",
-      "supported_agents_documented": "Existing Claude skill layout; portability beyond that not established. Exact upstream unresolved; local MIT license observed."
+      "supported_agents_documented": "Existing Claude skill layout; portability beyond that not established. Exact upstream unresolved; local MIT license observed.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "04580e266a4053dc098e3d4384baa5c2fdd873be",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Pinned source installed in shared directory; existing customized Claude Code user skill preserved. Agent invocation not rerun.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "graphify",
@@ -146,6 +202,27 @@
         "verified": "2026-11-29",
         "method": "graphify --version, package metadata and direct_url, clone origin/HEAD/status, Git blob comparison of every installed skill file",
         "owner_decision": "Central Brain D1 (27 Nov 2026) adopted this installation; reinstall, upgrade or reconfiguration needs a new owner decision"
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "0f22ae762e3e3d0b689fc7ad2b8192740628413b",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Pre-existing Claude Code, Codex and OpenCode installations verified by path; shared Codex bundle added for Antigravity. Agent invocation not rerun.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
       }
     },
     {
@@ -180,7 +257,17 @@
       ],
       "supported_agents_documented": "Claude Code >=2.1.139, Codex CLI, OpenCode >=1.3.4, Antigravity CLI, Cursor, Windsurf, OpenClaw; T3 Code integration for Claude/Codex documented. Some hosts only search memory.",
       "install_reference": "npx claude-mem install (reference only; select local provider and explicit host after review)",
-      "cautions": "Local memory uses existing provider plan, not necessarily zero inference cost; optional hosted sync/observer paid or trial. Review capture scope, history import and provider transfers. Do not use cloud or global capture by default; Central Brain remains source of truth."
+      "cautions": "Local memory uses existing provider plan, not necessarily zero inference cost; optional hosted sync/observer paid or trial. Review capture scope, history import and provider transfers. Do not use cloud or global capture by default; Central Brain remains source of truth.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Requires persistent activity capture/observer worker; owner excluded automatic background observers and external transfer."
+      }
     },
     {
       "id": "floorplan",
@@ -213,7 +300,30 @@
       ],
       "supported_agents_documented": "Claude Code and Codex native plugins documented; others not established.",
       "install_reference": "Claude /plugin marketplace add haydenschmitty/floorplan; Codex marketplace add then floorplan plugin (reference only)",
-      "cautions": "Uses the signed-in coding agent's plan; generated map and server are local by design, but agent still reads source. Review scope and never publish private maps. Compare with Graphify instead of installing both globally."
+      "cautions": "Uses the signed-in coding agent's plan; generated map and server are local by design, but agent still reads source. Review scope and never publish private maps. Compare with Graphify instead of installing both globally.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "94f81b463b7617e06d873ac71323ce71644c8399",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Scripts copied; no generated map or agent/model session test."
+        ]
+      }
     },
     {
       "id": "apple-design",
@@ -251,6 +361,16 @@
         "same_skill_as": "apple-look",
         "status": "resolved",
         "verified": "2026-11-29"
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "alias",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Same skill as Apple Look; deliberately not installed a second time."
       }
     },
     {
@@ -284,7 +404,28 @@
       ],
       "supported_agents_documented": "Claude Code, Codex, Pi, Claude.ai/Desktop skill upload, Gemini CLI, GitHub Copilot, Windsurf and compatible skill hosts documented.",
       "install_reference": "npx skills add blader/humanizer --agent codex (reference only)",
-      "cautions": "General editing aid, not proof of human authorship or a substitute for approved personal voice. Do not add false details or use to misrepresent authorship."
+      "cautions": "General editing aid, not proof of human authorship or a substitute for approved personal voice. Do not add false details or use to misrepresent authorship.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "a32f24407364c74c812b43c15926d638bee1e072",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "ponytail",
@@ -317,7 +458,30 @@
       ],
       "supported_agents_documented": "Claude Code, Codex, OpenCode, Antigravity CLI, Cursor, Gemini, Copilot, Pi, Hermes and other documented adapters.",
       "install_reference": "Codex marketplace add DietrichGebert/ponytail; review hooks before trust (reference only)",
-      "cautions": "Not a context proxy; benchmark output and correctness separately. Do not let brevity skip tests, security or requirements. Avoid ultra/default global mode until evaluated."
+      "cautions": "Not a context proxy; benchmark output and correctness separately. Do not let brevity skip tests, security or requirements. Avoid ultra/default global mode until evaluated.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+        "individual_skills_installed": 6,
+        "individual_skills_in_catalogued_collection": 6,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Skills-only; no proxy, hook, request interception or package integration enabled."
+        ]
+      }
     },
     {
       "id": "headroom",
@@ -350,7 +514,30 @@
       ],
       "supported_agents_documented": "Claude Code, Codex, OpenCode, Cursor, Copilot, Aider and other wrappers; MCP-capable clients via server. Antigravity/T3 native integration not established.",
       "install_reference": "uv tool install --python 3.13 'headroom-ai[all]' (reference only)",
-      "cautions": "Intercepts model requests and caches original content; optional learn/memory can alter instruction files. Review routes, provider auth, local cache and retention. Baseline before enabling; no stacking with Caveman proxy initially."
+      "cautions": "Intercepts model requests and caches original content; optional learn/memory can alter instruction files. Review routes, provider auth, local cache and retention. Baseline before enabling; no stacking with Caveman proxy initially.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "c9d7eae7e6254ff9864f1c1bd505ae1e37adca31",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Skills-only; no proxy, hook, request interception or package integration enabled."
+        ]
+      }
     },
     {
       "id": "token-optimizer",
@@ -383,7 +570,30 @@
       ],
       "supported_agents_documented": "Claude Code, Codex, OpenCode, OpenClaw, Hermes, Copilot, Pi; Antigravity beta documented.",
       "install_reference": "Codex plugin marketplace add alexgreensh/token-optimizer (reference only)",
-      "cautions": "Pinned LICENSE-SMALL-BUSINESS.md requires BOTH fewer than 5 people AND revenue under USD 20k/month for internal business use. README summaries have used OR; follow actual license. Personal noncommercial use permitted; no business deployment until eligibility reviewed. Audit/measurement before active compression."
+      "cautions": "Pinned LICENSE-SMALL-BUSINESS.md requires BOTH fewer than 5 people AND revenue under USD 20k/month for internal business use. README summaries have used OR; follow actual license. Personal noncommercial use permitted; no business deployment until eligibility reviewed. Audit/measurement before active compression.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "9a8c35e209fdd9c62804e04bccfa5831acfd429c",
+        "individual_skills_installed": 5,
+        "individual_skills_in_catalogued_collection": 5,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Skills-only; no proxy, hook, request interception or package integration enabled."
+        ]
+      }
     },
     {
       "id": "caveman",
@@ -416,7 +626,30 @@
       ],
       "supported_agents_documented": "Claude Code, Codex, OpenCode, Gemini CLI, Antigravity CLI and other adapters documented.",
       "install_reference": "See pinned INSTALL.md; select a single host and dry-run if later approved.",
-      "cautions": "CLI telemetry enabled by default; README documents opt-out. Cloud model routing sends full requests to separate service; keep cloud off and review telemetry. Some features can alter model routing/config. Test concise skill separately from proxy; avoid stacking compressors."
+      "cautions": "CLI telemetry enabled by default; README documents opt-out. Cloud model routing sends full requests to separate service; keep cloud off and review telemetry. Some features can alter model routing/config. Test concise skill separately from proxy; avoid stacking compressors.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+        "individual_skills_installed": 22,
+        "individual_skills_in_catalogued_collection": 22,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Skills-only; no proxy, hook, request interception or package integration enabled."
+        ]
+      }
     },
     {
       "id": "claude-code-setup",
@@ -448,7 +681,24 @@
       ],
       "supported_agents_documented": "Claude Code only verified; not a native Codex/OpenCode/Antigravity plugin.",
       "install_reference": "Claude Code /plugin install claude-code-setup@claude-plugins-official (reference only)",
-      "cautions": "Recommendations only; do not treat recommendations as authorization. Review suggested tools individually."
+      "cautions": "Recommendations only; do not treat recommendations as authorization. Review suggested tools individually.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.claude/skills/claude-code-setup/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "T3 Code via Claude provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "task-observer",
@@ -482,7 +732,17 @@
       ],
       "supported_agents_documented": "Claude apps/Cowork and Claude Code explicitly documented; Codex and OpenCode community ports based on older versions (not equivalent/current native support).",
       "install_reference": "npx skills@1.8.1 add rebelytics/one-skill-to-rule-them-all --skill task-observer (reference only)",
-      "cautions": "Captures observations; normal operation documented as local. Keep private review log scoped, exclude secrets, do not export observations or activate staged changes without approval."
+      "cautions": "Captures observations; normal operation documented as local. Keep private review log scoped, exclude secrets, do not export observations or activate staged changes without approval.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Its session-start instruction requires automatic observation and skill updates; owner excluded background observers and automatic memory capture."
+      }
     },
     {
       "id": "vercel-agent-desktop",
@@ -516,7 +776,17 @@
       ],
       "supported_agents_documented": "Any agent capable of invoking local CLI; skills CLI package available. Named T3/Perplexity integrations not verified; host sandbox/permissions determine usability.",
       "install_reference": "npm install -g agent-desktop; npx skills add vercel-labs/agent-desktop --skill agent-desktop (reference only)",
-      "cautions": "High-impact desktop permissions; only enable on user-approved machine, observe/confirm sensitive actions, no credentials capture. No global installation."
+      "cautions": "High-impact desktop permissions; only enable on user-approved machine, observe/confirm sensitive actions, no credentials capture. No global installation.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Skill requires the agent-desktop CLI and Windows UI permissions; standalone executable integration was not authorized by the skill-only installation."
+      }
     },
     {
       "id": "my-writing-style",
@@ -572,7 +842,33 @@
           "owner_initial_approved": 2,
           "owner_corrected_approved": 1
         }
-      }
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "82c8a14b363e7729f75651befd2bf8d9131fc157",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Load only for requested personal drafts or evaluation; original Erasmus-specific rules remain authoritative."
+        ]
+      },
+      "dependencies": [
+        "Bundled references, approved examples and evaluation notes; original Erasmus guide for relevant applications."
+      ]
     },
     {
       "id": "obsidian-markdown",
@@ -593,7 +889,9 @@
         "path": "LICENSE"
       },
       "load": "Read SKILL.md on demand when authoring or editing Obsidian Flavored Markdown (wikilinks, embeds, callouts, properties).",
-      "dependencies": [],
+      "dependencies": [
+        "Obsidian Markdown file format; no executable dependency."
+      ],
       "runtime_test": "verified-desktop-pilot: desktop pilot on a synthetic vault, Claude Code only; not an installed or approved runtime capability",
       "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
       "upstream_review": {
@@ -615,6 +913,29 @@
         "summary": "VERIFIED on desktop (synthetic vault, Claude Code authoring): structural M1, M1b, M2; runtime index via CLI; visual M1 PASS: all six properties, wikilinks, Pilot Index embed and Note, Tip, Warning and folded Question callouts rendered. Owner-provided screenshots from the pilot vault, independently reviewed by ChatGPT (reported to Claude Code by the owner; Claude Code did not view the images). NOT verified: iPhone, M3 sync round trip (deferred by owner), agents other than Claude Code.",
         "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md",
         "updated": "2026-12-01"
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Prior disposable-vault pilot evidence applies only to Claude Code; global installation not runtime tested."
+        ]
       }
     },
     {
@@ -636,7 +957,9 @@
         "path": "LICENSE"
       },
       "load": "Read SKILL.md on demand when creating or editing .base views, filters, formulas, or summaries.",
-      "dependencies": [],
+      "dependencies": [
+        "Obsidian Bases-capable Obsidian version for runtime use."
+      ],
       "runtime_test": "verified-desktop-pilot: desktop pilot on a synthetic vault, Claude Code only; not an installed or approved runtime capability",
       "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
       "upstream_review": {
@@ -658,6 +981,29 @@
         "summary": "VERIFIED on desktop: structural B1, B2; runtime base:query; visual B1 PASS (exactly Alpha, Beta, Epsilon; inactive projects, templates and instructions excluded); visual B2 PASS (9 and 19 days, empty value for the missing date without error, Max summary shows 19, empty-date row sorts last). Owner-provided screenshots from the pilot vault, independently reviewed by ChatGPT (reported to Claude Code by the owner; Claude Code did not view the images). NOT verified: runtime negative cases, base:views (active-file only, not allowed), iPhone (B3 deferred), other agents.",
         "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md",
         "updated": "2026-12-01"
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Prior disposable-vault pilot evidence applies only to Claude Code; global installation not runtime tested."
+        ]
       }
     },
     {
@@ -679,7 +1025,9 @@
         "path": "LICENSE"
       },
       "load": "Read SKILL.md on demand when creating or editing .canvas visual knowledge maps.",
-      "dependencies": [],
+      "dependencies": [
+        "JSON Canvas file format; no executable dependency."
+      ],
       "runtime_test": "verified-desktop-pilot: desktop pilot on a synthetic vault, Claude Code only; not an installed or approved runtime capability",
       "supported_agents_documented": "Claude Code, Codex, ChatGPT, Antigravity, OpenCode, Cursor, Hermes, Kiro.",
       "upstream_review": {
@@ -701,6 +1049,29 @@
         "summary": "VERIFIED on desktop: structural C1, C2; runtime indexing; visual C1 PASS (text node, file node for Beta Project, external website preview node, labelled relationship, and the C2-edited text). Owner-provided screenshots from the pilot vault, independently reviewed by ChatGPT (reported to Claude Code by the owner; Claude Code did not view the images). NOT verified: iPhone, other agents.",
         "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md",
         "updated": "2026-12-01"
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Prior disposable-vault pilot evidence applies only to Claude Code; global installation not runtime tested."
+        ]
       }
     },
     {
@@ -747,6 +1118,16 @@
         "summary": "PARTIAL. Verified: wrapper-guarded help, create, append, read, search, unresolved, aliases, links, backlinks, properties, base:query, and refusal of forbidden commands (CLI1, CLI2, CLI4). KNOWN LIMITATION (accepted by owner 2026-12-01, not retried): rename with link update (CLI3) waits on Obsidian's link-update dialog while 'Automatically update internal links' is off; the rename timed out and left links unresolved. Production vault: no note changed. The pilot is closed only after the owner confirms the CLI is turned off again.",
         "central_brain_record": "Machine/Handoffs/Q02 - Obsidian Connectors Review and Pilot Plan.md",
         "updated": "2026-12-01"
+      },
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Central Brain confines Obsidian CLI to the controlled pilot; global activation would widen that scope."
       }
     },
     {
@@ -785,7 +1166,17 @@
         ],
         "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
       },
-      "note": "Draft, not approved: not installed, no installation authorised."
+      "note": "Draft, not approved: not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Draft entry, not approved for global installation."
+      }
     },
     {
       "id": "knap",
@@ -823,7 +1214,17 @@
         ],
         "scope": "Pinned upstream documentation read by Claude Code on 2026-12-01 against the pinned commit (upstream main head on that date); no execution, no security audit of executables."
       },
-      "note": "Draft, not approved: not installed, no installation authorised."
+      "note": "Draft, not approved: not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Draft entry, not approved for global installation."
+      }
     },
     {
       "id": "obsidian-headless",
@@ -866,7 +1267,17 @@
         ],
         "scope": "Pinned upstream documentation read on 2026-12-01; recorded so Q02's Headless question has a documented answer: requires a paid subscription, so it is not pursued."
       },
-      "note": "Draft, not approved: not installed, no installation authorised."
+      "note": "Draft, not approved: not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "not-installed",
+        "installed_revision": null,
+        "location": null,
+        "compatible_agents": [],
+        "discovery": "not applicable",
+        "runtime_test": "not run for this installation",
+        "limitation": "Draft entry; requires paid Obsidian Sync and an account."
+      }
     },
     {
       "id": "maplibre-agent-skills",
@@ -902,7 +1313,28 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Load only relevant individual skills. Upstream marks skill-level eval status separately; registry review is not an eval or offline-map runtime test. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Load only relevant individual skills. Upstream marks skill-level eval status separately; registry review is not an eval or offline-map runtime test. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "22b834814a2758e8b488df0109d51d6f425a700f",
+        "individual_skills_installed": 12,
+        "individual_skills_in_catalogued_collection": 12,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "rust-skills",
@@ -937,7 +1369,30 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Prefer targeted skills-only reading. Do not enable hooks, permissions, background agents, auto-generated skills or external browser tools without separate approval. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Prefer targeted skills-only reading. Do not enable hooks, permissions, background agents, auto-generated skills or external browser tools without separate approval. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "5c40d3ad785193231b7d0dbfb8e1eb447e5edd94",
+        "individual_skills_installed": 38,
+        "individual_skills_in_catalogued_collection": 38,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Antigravity app skill picker visibly listed unsafe-checker on 3 Dec 2026 (owner screenshot); other 37 skills not individually checked. Shared and Claude paths verified; other provider discovery pending.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "README asserts MIT but no root LICENSE at this pin; local use only pending licence clarification; no browser/actionbook tools installed."
+        ]
+      }
     },
     {
       "id": "frontend-design",
@@ -974,7 +1429,28 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Original anthropics/claude-code plugins/frontend-design path not found at cd0d917542f2e5047352fc0bd7a1a488605d039a; use verified official plugin source. No automatic design changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised. Rechecked 3 Dec 2026 at e599fbcef8b361848e833ec5e3f5de10f450dac7: SKILL.md blob unchanged, plugin version 1.1.1, Apache-2.0 LICENSE present; pin kept, no duplicate entry."
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Original anthropics/claude-code plugins/frontend-design path not found at cd0d917542f2e5047352fc0bd7a1a488605d039a; use verified official plugin source. No automatic design changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised. Rechecked 3 Dec 2026 at e599fbcef8b361848e833ec5e3f5de10f450dac7: SKILL.md blob unchanged, plugin version 1.1.1, Apache-2.0 LICENSE present; pin kept, no duplicate entry.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "9555ab2ea7f859f614e6302923fc9a4b559c3f99",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "Claude Code synced frontend-design plugin (version 1.1.1)"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Pinned skill blob verified in shared directory and in Claude Code synced plugin; claude plugin list reports loaded. Other provider discovery not runtime tested; OpenCode standalone /api/skill returned zero.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "webapp-testing",
@@ -1011,7 +1487,28 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Inspect helper scripts before execution under local safety rules; no installation, server startup, browser actions or testing against production without authorization. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Inspect helper scripts before execution under local safety rules; no installation, server startup, browser actions or testing against production without authorization. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "6e83444ffacecd38b93d1be8381967de84a427f6",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "web-quality-skills",
@@ -1047,7 +1544,28 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Distinguish field, lab and static evidence. No external URL/data submission or browser tooling installation without authorization. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Distinguish field, lab and static evidence. No external URL/data submission or browser tooling installation without authorization. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+        "individual_skills_installed": 6,
+        "individual_skills_in_catalogued_collection": 6,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": []
+      }
     },
     {
       "id": "trail-of-bits-skills",
@@ -1083,7 +1601,30 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Use narrowly scoped defensive reviews on authorized code. Review tools and data flows before execution; no installation or automatic code changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Use narrowly scoped defensive reviews on authorized code. Review tools and data flows before execution; no installation or automatic code changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "partial-skills-only",
+        "installed_revision": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "individual_skills_installed": 77,
+        "individual_skills_in_catalogued_collection": 97,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Antigravity app skill picker visibly listed rust-review on 3 Dec 2026 (owner screenshot); other 76 retained skills not individually checked. Shared and Claude paths verified; other provider discovery pending.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "77 of 97 individual skill folders installed. Twenty require files outside the skill folder in the plugin layout and were removed from global discovery."
+        ]
+      }
     },
     {
       "id": "hallmark",
@@ -1122,7 +1663,30 @@
         ],
         "scope": "Pinned upstream documentation, licence and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. SKILL.md version 2.0.0. scripts/install-hook.mjs writes a hook into Claude Code settings; review before any use. Listed at the owner's request on 3 Dec 2026; no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. SKILL.md version 2.0.0. scripts/install-hook.mjs writes a hook into Claude Code settings; review before any use. Listed at the owner's request on 3 Dec 2026; no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Optional Claude Code hook not installed; scripts and references preserved."
+        ]
+      }
     },
     {
       "id": "impeccable",
@@ -1164,7 +1728,30 @@
         ],
         "scope": "Pinned upstream documentation, licence and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. Version 4.13.1. Pinned file is the Claude Code build; the Claude plugin marketplace installs ./plugin and other agents have their own build folders. Plugin hooks run on session start, edits and stop. README: telemetry defaults to yes at install; new designs fetch a remote catalog unless disabled. Listed at the owner's request on 3 Dec 2026; no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. Version 4.13.1. Pinned file is the Claude Code build; the Claude plugin marketplace installs ./plugin and other agents have their own build folders. Plugin hooks run on session start, edits and stop. README: telemetry defaults to yes at install; new designs fetch a remote catalog unless disabled. Listed at the owner's request on 3 Dec 2026; no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "1b869a1e565a7e7961b5b1f7698a85e11700f84e",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Skills-only builds installed; engine binary not downloaded or run, telemetry not enabled, optional hooks not installed."
+        ]
+      }
     },
     {
       "id": "mattpocock-skills",
@@ -1202,7 +1789,30 @@
         ],
         "scope": "Pinned upstream documentation, licence and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. One collection entry, not one per skill; plugin version 1.3.2 lists 27 skills (misc and in-progress folders are outside it). On 3 Dec 2026 the Anthropic official marketplace pinned an older commit, 49dd158d1076134a641b33efb035946536778336. Overlaps Superpowers on TDD, debugging and review; do not stack by default. Listed at the owner's request on 3 Dec 2026; no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. One collection entry, not one per skill; plugin version 1.3.2 lists 27 skills (misc and in-progress folders are outside it). On 3 Dec 2026 the Anthropic official marketplace pinned an older commit, 49dd158d1076134a641b33efb035946536778336. Overlaps Superpowers on TDD, debugging and review; do not stack by default. Listed at the owner's request on 3 Dec 2026; no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
+        "individual_skills_installed": 27,
+        "individual_skills_in_catalogued_collection": 27,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Full skill files and supporting resources verified at user paths; Codex, Claude Code, Antigravity and T3 session discovery not runtime tested; OpenCode standalone /api/skill probe returned zero even for pre-existing Graphify.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Project setup skill was installed as text but not run. Existing Claude Code research skill kept; Matt research is available from shared directory to the other agents."
+        ]
+      }
     },
     {
       "id": "unslop-design",
@@ -1242,7 +1852,30 @@
         ],
         "scope": "Pinned upstream documentation, licence and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. Version 1.14.2. The Claude plugin adds a PostToolUse hook; the installer links into every detected agent; the sample GitHub Action asks for pull-requests: write. None authorised. Listed at the owner's request on 3 Dec 2026; no installation authorised."
+      "note": "Pinned upstream documentation inspected on 2026-12-03; not installed or tested here. Version 1.14.2. The Claude plugin adds a PostToolUse hook; the installer links into every detected agent; the sample GitHub Action asks for pull-requests: write. None authorised. Listed at the owner's request on 3 Dec 2026; no installation authorised.",
+      "local_installation": {
+        "checked": "2026-12-03",
+        "state": "skills-only",
+        "installed_revision": "2195acdafd0e7a51280c5e1e552aceb3ca5df0a3",
+        "individual_skills_installed": 1,
+        "individual_skills_in_catalogued_collection": 1,
+        "locations": [
+          "~/.agents/skills/<individual-skill>/SKILL.md",
+          "~/.claude/skills/<individual-skill>/SKILL.md"
+        ],
+        "compatible_agents": [
+          "Claude Code",
+          "Codex",
+          "OpenCode",
+          "Google Antigravity",
+          "T3 Code via provider"
+        ],
+        "discovery": "Antigravity app skill picker visibly listed unslop-design on 3 Dec 2026 (owner screenshot); shared and Claude file paths verified. Other provider discovery not runtime tested; OpenCode standalone /api/skill returned zero.",
+        "runtime_test": "not run after global installation",
+        "limitations": [
+          "Scripts copied; edit hook and GitHub Action not installed."
+        ]
+      }
     }
   ]
 }
