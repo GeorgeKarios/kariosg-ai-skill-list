@@ -1,5 +1,11 @@
 # Source provenance and redistribution
 
+## Trail of Bits completion, 3 Dec 2026
+
+The owner separately requested the remaining Trail of Bits skills. At the catalogue pin `149d7b21f4067765b82e67029730b42d228ef4b4`, the README blob matched the registered SHA. Eight upstream plugin packages containing the 20 remaining skills were copied intact to `~/.local/share/trailofbits-skills/149d7b21/` with the root licence and README. All 463 copied files were byte-compared with the pinned archive; all parent-relative links from the 20 original `SKILL.md` files resolve in that layout. Twenty user-level entry points in each agent directory retain the original name and description and load the complete original file on demand. This is a local discovery adapter, not an upstream file modification or synchronization service. The 77 direct bundles remain untouched. Both user directories have no duplicate frontmatter names.
+
+The packages contain no hooks. Zeroize Audit includes a Serena MCP definition; copying it did not enable the server. No scripts, external tools, agents or model sessions were run. The new entry points are file-verified; provider discovery and runtime behavior remain pending. The 77/97 statement below records the earlier installation state before this follow-up; the current state is 97/97.
+
 ## Local installation verification, 3 Dec 2026
 
 The owner authorized user-level installation of the catalogue's compatible skill files. Public source archives were downloaded by exact `registry.json` commit SHA; private bundles were exported with `git archive` at their pinned commits. No upstream installer or bundled executable was run. The shared `~/.agents/skills/` root contains 207 individual bundles. Of these, 204 `SKILL.md` bodies were byte-matched against downloaded archives by SHA-256; the remaining three archive-root/private copies were checked separately against their pinned source. Graphify was already installed in all four agent-specific user roots at upstream 0.9.121; its duplicate shared copy was removed. The direct Git blob checks matched Hallmark `d2777172`, Unslop `624eeca8`, Frontend Design `a5333457` (including Claude's loaded synced plugin), and the Claude build of Impeccable `245a0363`. Impeccable's `.agents` build is a distinct upstream file from the same commit.

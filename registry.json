@@ -1603,16 +1603,17 @@
         ],
         "scope": "Pinned upstream documentation and stated requirements; no executable audit or runtime test."
       },
-      "note": "Pinned upstream documentation inspected on 2026-12-02; not installed or tested here. Use narrowly scoped defensive reviews on authorized code. Review tools and data flows before execution; no installation or automatic code changes. Listed at the owner's request on 2 Dec 2026; not installed, no installation authorised.",
+      "note": "Pinned upstream documentation inspected on 2026-12-02 and registered without installation at that time. On 2026-12-03 the owner authorized local skill installation; all 97 skill entry points are now present, with 20 loading intact pinned plugin packages on demand. Runtime checks and third-party tool dependencies remain pending. Use only for narrowly scoped defensive work on authorized code.",
       "local_installation": {
         "checked": "2026-12-03",
-        "state": "partial-skills-only",
+        "state": "skills-only",
         "installed_revision": "149d7b21f4067765b82e67029730b42d228ef4b4",
-        "individual_skills_installed": 77,
+        "individual_skills_installed": 97,
         "individual_skills_in_catalogued_collection": 97,
         "locations": [
-          "~/.agents/skills/<individual-skill>/SKILL.md",
-          "~/.claude/skills/<individual-skill>/SKILL.md"
+          "~/.agents/skills/<individual-skill>/SKILL.md (77 direct bundles; 20 on-demand entry points)",
+          "~/.claude/skills/<individual-skill>/SKILL.md (77 direct bundles; 20 on-demand entry points)",
+          "~/.local/share/trailofbits-skills/149d7b21/plugins/ (intact pinned upstream packages for the 20 entry points)"
         ],
         "compatible_agents": [
           "Claude Code",
@@ -1621,10 +1622,12 @@
           "Google Antigravity",
           "T3 Code via provider"
         ],
-        "discovery": "Antigravity app skill picker visibly listed rust-review on 3 Dec 2026 (owner screenshot); other 76 retained skills not individually checked. Shared and Claude paths verified; other provider discovery pending.",
-        "runtime_test": "not run after global installation",
+        "discovery": "All 97 user-level entry points and resources verified by file inspection; Antigravity app previously listed rust-review. The 20 new entry points have not been checked in a fresh agent session. T3 inherits its selected provider; OpenCode standalone API probe remains inconclusive.",
+        "runtime_test": "not run after completing the 20 plugin-dependent skill entries",
         "limitations": [
-          "77 of 97 individual skill folders installed. Twenty require files outside the skill folder in the plugin layout and were removed from global discovery."
+          "Twenty skills use small local entry points that read the unchanged pinned upstream SKILL.md from its intact plugin directory. The original packages contain 463 files, all byte-matched to the pinned archive; parent-relative references resolve.",
+          "Zeroize Audit source includes a Serena MCP definition; it was stored but not enabled. Skill scripts, external tools and agent workers were not run or installed.",
+          "Cross-agent discovery and runtime behavior of the 20 entry points remain untested."
         ]
       }
     },
