@@ -210,8 +210,10 @@
         "individual_skills_installed": 1,
         "individual_skills_in_catalogued_collection": 1,
         "locations": [
-          "~/.agents/skills/<individual-skill>/SKILL.md",
-          "~/.claude/skills/<individual-skill>/SKILL.md"
+          "~/.claude/skills/graphify/",
+          "~/.codex/skills/graphify/",
+          "~/.config/opencode/skills/graphify/",
+          "~/.gemini/config/skills/graphify/"
         ],
         "compatible_agents": [
           "Claude Code",
@@ -220,7 +222,7 @@
           "Google Antigravity",
           "T3 Code via provider"
         ],
-        "discovery": "Pre-existing Claude Code, Codex and OpenCode installations verified by path; shared Codex bundle added for Antigravity. Agent invocation not rerun.",
+        "discovery": "Pre-existing Claude Code, Codex, OpenCode and Antigravity user bundles verified by path and upstream 0.9.121 revision; no duplicate shared copy. Agent invocation not rerun.",
         "runtime_test": "not run after global installation",
         "limitations": []
       }
