@@ -31,6 +31,10 @@
 | testing-web-quality | Webapp Testing (Anthropic) | upstream-verified | [Pinned documentation](https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing/SKILL.md) |
 | testing-web-quality | Web Quality Skills (Addy Osmani) | upstream-verified | [Pinned documentation](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/README.md) |
 | security | Trail of Bits Skills | upstream-verified | [Pinned documentation](https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/README.md) |
+| design | Hallmark | upstream-verified | [Pinned documentation](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/SKILL.md) |
+| design | Impeccable | upstream-verified | [Pinned documentation](https://github.com/pbakaus/impeccable/blob/1b869a1e565a7e7961b5b1f7698a85e11700f84e/.claude/skills/impeccable/SKILL.md) |
+| engineering | Matt Pocock Skills | upstream-verified | [Pinned documentation](https://github.com/mattpocock/skills/blob/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f/README.md) |
+| design | Unslop Design | upstream-verified | [Pinned documentation](https://github.com/marcosnovo/unslop-design/blob/2195acdafd0e7a51280c5e1e552aceb3ca5df0a3/SKILL.md) |
 
 [Phase 2.4 audit](PHASE_2_4_SOURCE_AUDIT.md) · [Manifest](../registry.json). Four local source entries, eleven upstream-reviewed entries, one owner-approved writing skill (runtime pending). Apple Design (dickwu) is the upstream of the installed Apple Look, not a separate skill (resolved 29 Nov 2026). All runtime checks pending. No third-party installation.
 
@@ -43,3 +47,5 @@ Phase 3.3: Codex partial writing runtime; all three completed examples approved 
 Q02 (1 Dec 2026): seven entries from `obsidianmd/obsidian-skills` pinned at `9c9560a870fd490b0e1a847f2c8401a50e2d931d` (MIT): four upstream-verified (Markdown, Bases, JSON Canvas, CLI) and three draft (Defuddle, Knap, Headless; the last needs a paid subscription). Nothing installed; runtime tests pending. CLI use is limited to the controlled pilot recorded in the registry `approved_scope`.
 
 Q02 pilot (1 Dec 2026): Markdown, Bases and JSON Canvas verified on desktop in a disposable vault (Claude Code only; visual checks by the owner, screenshots reviewed by ChatGPT). Obsidian CLI partial: reads, create, append, base:query verified; rename with link update is a known limitation. Not verified: iPhone, sync round trip, other agents. Entries remain references, not installed or approved capabilities.
+
+3 Dec 2026 (owner request): four upstream-verified entries added (Hallmark, Impeccable, Unslop Design under design; Matt Pocock Skills under engineering); registry now holds 33 entries. Frontend Design was already listed and was rechecked, not duplicated. Not installed; runtime pending.
